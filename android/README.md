@@ -1,8 +1,8 @@
 # Swaadfolio Android preview
 
-Package: `com.dapperdude404.swaadfolio`. Android 8.0+ with an up-to-date Android System WebView. This is a bundled WebView app, not a native rewrite or Play Store release.
+Swaadfolio Preview 0.2.0 supports Android 8.0+ with an up-to-date Android System WebView. The debug package `com.dapperdude404.swaadfolio.preview` installs alongside the first Android APK, so that app's saved recipes stay accessible. The preview starts with its own cookbook storage.
 
-The Gradle build copies `../dist` into generated APK assets. Recipes, photos, ingredient aliases, search, favourites, personal recipes, Beginner cooking mode, Besan Chilla portions and language packs therefore use the same implementation as the website. No duplicate catalogue is maintained. All 14 current methods and kitchen notes have Hinglish versions. Spanish/French remain basic interface packs with English recipe text.
+The app bundles the website's `dist/` recipe book. Hinglish is the default, with descriptions, ingredient lists, methods, kitchen notes and Beginner cooking mode for all 14 dishes. Use the language controls at the top of the cookbook, beside the method or in Beginner mode. English is fully available. The French and Spanish starter packs translate navigation and cooking controls while showing recipes in English.
 
 The APK uses AndroidX WebViewAssetLoader at a fixed HTTPS app origin, DOM storage, Android Back navigation, system-bar insets and the system image picker. There is no JavaScript/native bridge. It requests no network, camera or broad storage permission. External HTTPS credits open in the device browser. Photos are restricted to JPG, PNG and WebP; the web app validates size and decodes them before storing.
 
@@ -17,7 +17,7 @@ cd android
 ./gradlew assembleDebug testDebugUnitTest lintDebug
 ```
 
-Output: `app/build/outputs/apk/debug/app-debug.apk`. The debug APK is signed with the build machine's debug key and is intended for testing. Future APKs signed with a different key cannot update it in place. Do not uninstall or clear app data without preserving any personal recipes you need. Production signing and Play Store publication are not configured.
+Output is `app/build/outputs/apk/debug/app-debug.apk`. An update to this preview needs the same debug signing key. Keep personal recipes in the app where you created them. Production builds use the application ID `com.dapperdude404.swaadfolio` and need a release key.
 
 ## Storage and updates
 
