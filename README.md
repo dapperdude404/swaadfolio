@@ -21,7 +21,7 @@
 
 Picture the sizzle of jeera in a warm pan, the smell of fresh dhaniya, and a meal you made yourself. Whether you're making your first chilla or returning to a family favourite, Swaadfolio is here to help you feel at home in the kitchen.
 
-Our collection brings together **14 home-style Indian recipes**—from a quick breakfast to a comforting plate to share.
+Our collection brings together **100 home-style Indian recipes**, with dishes for breakfast, lunch, snacks and dessert.
 
 ### 🔎 Aaj kya banayein?
 
@@ -37,7 +37,7 @@ Switch on **Beginner cooking mode** and take one instruction at a time. Check of
 
 ### 🌍 Apni bhasha mein
 
-The cookbook opens in **Hinglish**, with ingredient lists, methods and kitchen notes for all 14 dishes. Change the language at the top of the page, beside a recipe's method or in Beginner cooking mode. English recipes are available in full. Spanish and French translate the main navigation and cooking controls while keeping recipe text in English. See [language coverage](docs/languages.md).
+The cookbook opens in **Hinglish**, with ingredient lists, methods and kitchen notes for all 100 dishes. Change the language at the top of the page, beside a recipe's method or in Beginner cooking mode. English recipes are available in full. Spanish and French translate the main navigation and cooking controls while keeping recipe text in English. See [language coverage](docs/languages.md).
 
 ### 📖 Apni recipes, apni kahani
 
@@ -47,24 +47,19 @@ Save favourites for another day or add your own Indian recipes with a photo—pe
 
 For **Besan Chilla**, choose 1–6 servings to adjust ingredient amounts and the water in the method. These are estimates: taste and adjust the seasoning, and remember that cooking time and pan size may change. Smart portions are available for this recipe only for now.
 
-> **A note about your cookbook:** Personal recipes, photos and bookmarks stay in the current browser on this device. They don't sync between devices, and clearing site data can remove them.
+> **A note about your cookbook:** Personal recipes, photos and bookmarks are stored in the browser or Android app where you made them. Clearing site or app data can erase them.
 
 ## On the menu
 
-| Region | A taste of Swaadfolio |
-| --- | --- |
-| Karnataka | Rava Dosa |
-| Maharashtra | Kanda Poha |
-| Gujarat | Khaman Dhokla |
-| Uttar Pradesh | Lucknowi Matar Pulao |
-| West Bengal | Aloo Posto |
-| Tamil Nadu | Tomato Rasam |
-| Kerala | Paal Payasam |
-| Punjab | Paneer Butter Masala · Chana Masala |
-| North India | Dal Tadka · Aloo Gobi · Besan Chilla · Jeera Aloo |
-| Indian home-style | Tomato Chutney |
+| Course | Recipes | A taste of Swaadfolio |
+| --- | ---: | --- |
+| Breakfast | 16 | Rava Dosa · Idli · Aloo Paratha · Methi Thepla |
+| Mains | 36 | Paneer Butter Masala · Dalma · Dal Bati · Vegetable Galho |
+| Sides | 18 | Aloo Posto · Avial · Kashmiri Haak · Coconut Chutney |
+| Snacks | 16 | Khaman Dhokla · Vegetable Momo · Kutchi Dabeli · Steamed Patra |
+| Desserts | 14 | Paal Payasam · Chhena Poda · Ukadiche Modak · Elaichi Phirni |
 
-These recipes are home-style versions. Ingredient photo coverage and portion scaling are still being expanded. Recipes and photographs are not a claim of professional kitchen testing.
+The original 14 dishes have recipe photos. New dishes use an illustrated recipe card and show the available ingredient photos in their checklists.
 
 ## Get started
 
@@ -80,7 +75,7 @@ On Windows, use `py -m http.server 8000 --directory dist`. Open [localhost:8000]
 
 ## Made for sharing ideas
 
-Swaadfolio begins with Indian regional cooking. Future ideas include more recipes, wider smart-portion coverage and an Android app; these are plans, not released features.
+Swaadfolio begins with Indian regional cooking. The cookbook also has an Android preview. See the [Android build and storage notes](android/README.md).
 
 Want to help? Read the [contribution guide](CONTRIBUTING.md), [report a bug](https://github.com/dapperdude404/swaadfolio/issues/new?template=bug_report.yml), or browse the [discovery notes](DISCOVERY_PACK.md).
 

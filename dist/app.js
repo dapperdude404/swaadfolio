@@ -88,11 +88,17 @@
   }
   const hrefFor = (id, view = "recipes") => (view === "saved" ? "#saved/recipe/" : "#recipe/") + id;
   function imageFor(r) {
-    if (curated.has(r.id)) return '<img src="assets/' + r.id + '.webp" alt="" loading="lazy">';
+    if (curated.has(r.id) && r.photo !== false) return '<img src="assets/' + r.id + '.webp" alt="" loading="lazy">';
     if (typeof r.photo === "string" && /^data:image\/(?:webp|jpeg|png);base64,[a-zA-Z0-9+/=]+$/.test(r.photo)) {
       return '<img src="' + r.photo + '" alt="" loading="lazy">';
     }
     return '<div class="placeholder" aria-hidden="true">' + icon("book") + '</div>';
+  }
+  function formatTime(totalMinutes) {
+    if (totalMinutes < 60) return totalMinutes + " min";
+    const hours = Math.floor(totalMinutes / 60);
+    const minutes = totalMinutes % 60;
+    return hours + " h" + (minutes ? " " + minutes + " min" : "");
   }
   function saveButton(r, compact) {
     const isSaved = saved.has(r.id);
@@ -118,8 +124,8 @@
     byId("grid").innerHTML = rows.map(r =>
       '<article class="card"><a class="card-link" href="' + hrefFor(r.id,route.view) + '" aria-label="' + esc(t("Open recipe") + " · " + r.name) + '">' +
       '<div class="card-photo">' + imageFor(r) + '</div><div class="card-info"><span class="region">' + esc(r.region) + '</span><h3 data-no-translate>' +
-      esc(r.name) + '</h3><p data-no-translate>' + esc(SwaadfolioLanguage.recipe(r).description) + '</p><div class="meta"><span>' + icon("clock") + esc(r.minutes) +
-      ' min</span><i class="sep"></i><span>' + icon(courses[r.course]) + esc(r.course) + '</span></div></div></a>' + saveButton(r,true) + '</article>'
+      esc(r.name) + '</h3><p data-no-translate>' + esc(SwaadfolioLanguage.recipe(r).description) + '</p><div class="meta"><span>' + icon("clock") + formatTime(r.minutes) +
+      '</span><i class="sep"></i><span>' + icon(courses[r.course]) + esc(r.course) + '</span></div></div></a>' + saveButton(r,true) + '</article>'
     ).join("");
     const empty = byId("empty"); empty.hidden = !!rows.length;
     if (!rows.length) {
@@ -185,7 +191,7 @@
     el.innerHTML = backLink(route.view) + '<div class="detail-lead"><div class="detail-photo">' + imageFor(r) +
       '</div><div class="detail-intro"><span class="overline"><span>' + esc(r.region) + '</span> · <span>' + esc(r.course) +
       '</span></span><h1 tabindex="-1" data-no-translate>' + esc(r.name) + '</h1><p data-no-translate' + recipeLang + '>' +
-      esc(description) + '</p><div class="meta"><span>' + icon("clock") + esc(r.minutes) + ' min</span><span>' +
+      esc(description) + '</p><div class="meta"><span>' + icon("clock") + formatTime(r.minutes) + '</span><span>' +
       icon("serve") + 'Serves ' + esc(servings) + '</span>' + level + '</div><div class="actions">' + saveButton(r,false) +
       (isCurated ? '' : '<a class="button ghost" href="#edit/' + r.id + '">Edit recipe</a>') + '</div></div></div>' +
       '<div class="cook-tools"><button type="button" class="button primary" data-cook-start>' +
