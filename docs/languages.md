@@ -4,7 +4,7 @@ Swaadfolio opens in Hinglish for new visitors. Use **Bhasha / Language** at the 
 
 | Pack | Coverage |
 | --- | --- |
-| Hinglish (`hi-Latn`) | All 14 curated recipes, including ingredient amounts, descriptions, methods and kitchen notes. Also covers navigation, search, Beginner cooking mode, portions and the personal recipe editor. |
+| Hinglish (`hi-Latn`) | All 100 curated recipes, including ingredient amounts, descriptions, methods and kitchen notes. Also covers navigation, search, Beginner cooking mode, portions and the personal recipe editor. |
 | English (`en`) | Original recipes and interface. Ingredient photos and Hinglish ingredient aliases are retained. |
 | Spanish (`es`) | Starter interface pack for navigation, filters and cooking controls. Recipe text and forms are in English. |
 | French (`fr`) | Starter interface pack for navigation, filters and cooking controls. Recipe text and forms are in English. |

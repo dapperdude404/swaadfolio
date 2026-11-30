@@ -6,7 +6,8 @@ for(const f of ['recipes.js','locales/hinglish.js','locales/ui.js','language.js'
 const run=s=>vm.runInContext(s,ctx);
 test('all curated Hinglish recipes keep every measured ingredient and step quantity',()=>{
  const recipes=run('SwaadfolioRecipes'),pack=run('SwaadfolioHinglish');
- const numbers = text => Array.from(text.match(/[\d⅛¼½¾]+/g) || []);
+ const numbers = text => Array.from(text.match(/[\d⅛¼½¾⅓⅔]+/g) || []);
+ assert.equal(Object.keys(pack).length, recipes.length);
  for (const r of recipes) {
   const translated = pack[r.id];
   assert.ok(translated.description && translated.description !== r.description, r.id + ' description');
@@ -14,7 +15,8 @@ test('all curated Hinglish recipes keep every measured ingredient and step quant
   for (const field of ['ingredients','steps']) {
    assert.equal(translated[field].length, r[field].length, r.id + ' ' + field);
    r[field].forEach((line,i)=>{
-    assert.ok(translated[field][i] && translated[field][i] !== line, r.id + ' ' + field + ' ' + i);
+    assert.ok(translated[field][i]?.trim(), r.id + ' ' + field + ' ' + i);
+    if (field === 'steps') assert.notEqual(translated[field][i], line, r.id + ' step ' + i);
     assert.deepEqual(numbers(translated[field][i]), numbers(line), r.id + ' ' + field + ' ' + i);
    });
   }

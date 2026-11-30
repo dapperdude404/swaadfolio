@@ -86,3 +86,37 @@ test('personal recipe editor keeps draft text and stable course values across la
  assert.equal(course.selectedOptions[0].textContent,'Mains');
  dom.window.close();
 });
+
+test('100-recipe catalogue preserves saved recipes and opens a new dish with translated cooking steps',async()=>{
+ const dom=boot('#recipes',{'swaadfolio.v1.saved.besan-chilla':'1'}),w=dom.window,d=w.document;
+ try {
+  assert.equal(d.querySelectorAll('#grid .card').length,100);
+  assert.equal(d.querySelector('[data-save="besan-chilla"]').getAttribute('aria-pressed'),'true');
+  assert.ok(d.querySelector('a[href="#recipe/besan-chilla"] .card-photo img'));
+  assert.match(d.querySelector('a[href="#recipe/idli"] .meta').textContent,/10 h 25 min/);
+
+  const search=d.querySelector('#search');
+  search.value='matar paneer pyaaz';
+  search.dispatchEvent(new w.Event('input'));
+  const card=d.querySelector('a[href="#recipe/matar-paneer"]');
+  assert.ok(card?.querySelector('.placeholder'));
+  assert.equal(card.querySelector('img'),null);
+
+  const routeChanged=new Promise(resolve=>w.addEventListener('hashchange',resolve,{once:true}));
+  w.location.hash=card.hash;
+  await routeChanged;
+  assert.match(d.querySelector('.steps').textContent,/8–10 minute/);
+  assert.match(d.querySelector('.note').textContent,/Paneer daalne ke baad/);
+  assert.ok(d.querySelector('.ingredients img[src="assets/ingredients/onion.jpg"]'));
+
+  d.querySelector('[data-cook-start]').click();
+  d.querySelector('[data-cook-next]').click();
+  assert.match(d.querySelector('.cook-panel').textContent,/Step 2 \/ 3/);
+  change(w,'#cooking-language','en');
+  assert.match(d.querySelector('.cook-panel').textContent,/Add tomatoes, coriander powder and chilli/);
+  assert.equal(w.localStorage.getItem('swaadfolio.v1.language'),'en');
+  assert.equal(d.querySelector('#method-language').value,'en');
+ } finally {
+  dom.window.close();
+ }
+});
