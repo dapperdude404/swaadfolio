@@ -1,22 +1,19 @@
 # Language coverage
 
-Swaadfolio has a public website and a language selector. The language preference is saved only in the current browser when storage is available. No translation service receives your recipes.
+Swaadfolio opens in Hinglish for new visitors. Use **Bhasha / Language** at the top of the cookbook or **Recipe ki bhasha** beside the method and in Beginner cooking mode. The same choice applies throughout the cookbook and is remembered in the current browser or Android app.
 
-| Pack | Available content | Remaining English content |
-| --- | --- | --- |
-| English | Original recipes and interface | — |
-| Hinglish (`hi-Latn`) | All 14 curated methods and kitchen notes; main navigation, filters and cooking controls | Ingredient quantities, descriptions, forms and some interface messages |
-| Spanish (`es`) | Main navigation, filters and cooking controls | Recipe instructions, ingredients, descriptions, forms and some messages |
-| French (`fr`) | Main navigation, filters and cooking controls | Recipe instructions, ingredients, descriptions, forms and some messages |
+| Pack | Coverage |
+| --- | --- |
+| Hinglish (`hi-Latn`) | All 14 curated recipes, including ingredient amounts, descriptions, methods and kitchen notes. Also covers navigation, search, Beginner cooking mode, portions and the personal recipe editor. |
+| English (`en`) | Original recipes and interface. Ingredient photos and Hinglish ingredient aliases are retained. |
+| Spanish (`es`) | Starter interface pack for navigation, filters and cooking controls. Recipe text and forms are in English. |
+| French (`fr`) | Starter interface pack for navigation, filters and cooking controls. Recipe text and forms are in English. |
 
-Ingredient aliases in Hinglish remain visible in every language. Personal recipes stay in the language their author entered. Unsupported recipe translations fall back to English; they are never automatically invented. A notice beside the selector explains each pack's coverage.
+Existing language preferences are respected. Personal recipe text stays as its author wrote it. English is used for a curated recipe until its Hinglish content is available.
 
-## Extending packs
+## Extending the Hinglish pack
 
-- Add curated Hinglish methods and notes by stable recipe ID in `dist/locales/hinglish.js`. Keep steps in the original order, preserving quantities, cooking times, temperatures, cautions and technique.
-- Add interface labels to `dist/locales/ui.js`; entries are ordered Hinglish, French, Spanish. Update the coverage notice if support changes.
-- Keep serving scaling consistent with the original method. Besan Chilla alone currently supports smart portions.
-- Run `node --test tests/*.test.cjs` and check switching languages in normal and Beginner cooking modes. Check returning to English, stored preference after reload, portion changes and ingredient checkboxes.
-- Translation tests detect missing steps and changed numbers, but do not replace a human review of meaning.
-
-These are starter packs, not full international translations. Additional countries' cuisines and an Android app are separate future work.
+- Add the description, ingredients, steps and kitchen note by stable recipe ID in `dist/locales/hinglish.js`. Preserve ingredient order for the photo checklist, along with amounts, cook times and techniques.
+- Add interface labels to `dist/locales/ui.js`; entries are ordered Hinglish, French, Spanish.
+- Check the Besan Chilla quantities in both the ingredients and method after changing servings.
+- Run the catalogue and language tests, then verify a language switch in the recipe and Beginner cooking mode.

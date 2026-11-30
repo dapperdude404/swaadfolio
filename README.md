@@ -37,7 +37,7 @@ Switch on **Beginner cooking mode** and take one instruction at a time. Check of
 
 ### 🌍 Apni bhasha mein
 
-Choose **Hinglish** for the methods and kitchen notes in all 14 curated recipes, including Beginner cooking mode. English is also available. Spanish and French are **starter interface packs** for navigation and cooking controls; their recipe text and forms remain in English. Ingredient quantities and some screens remain English in Hinglish mode too. Your language preference stays in this browser. See [language coverage](docs/languages.md).
+The cookbook opens in **Hinglish**, with ingredient lists, methods and kitchen notes for all 14 dishes. Change the language at the top of the page, beside a recipe's method or in Beginner cooking mode. English recipes are available in full. Spanish and French translate the main navigation and cooking controls while keeping recipe text in English. See [language coverage](docs/languages.md).
 
 ### 📖 Apni recipes, apni kahani
 

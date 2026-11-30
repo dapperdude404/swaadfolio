@@ -4,10 +4,21 @@ const read=f=>fs.readFileSync(path.join(root,f),'utf8');
 const ctx=vm.createContext({localStorage:{getItem:()=>null,setItem:()=>{}},document:{}});
 for(const f of ['recipes.js','locales/hinglish.js','locales/ui.js','language.js'])vm.runInContext(read(f),ctx);
 const run=s=>vm.runInContext(s,ctx);
-test('all curated Hinglish methods preserve step counts and numerical quantities/times',()=>{
+test('all curated Hinglish recipes keep every measured ingredient and step quantity',()=>{
  const recipes=run('SwaadfolioRecipes'),pack=run('SwaadfolioHinglish');
- for(const r of recipes){assert.equal(pack[r.id].steps.length,r.steps.length,r.id);assert.ok(pack[r.id].tip);
- r.steps.forEach((s,i)=>assert.deepEqual(Array.from(pack[r.id].steps[i].match(/[\d¼½¾]+/g)||[]),Array.from(s.match(/[\d¼½¾]+/g)||[]),r.id+' step '+i));}
+ const numbers = text => Array.from(text.match(/[\d⅛¼½¾]+/g) || []);
+ for (const r of recipes) {
+  const translated = pack[r.id];
+  assert.ok(translated.description && translated.description !== r.description, r.id + ' description');
+  assert.ok(translated.tip && translated.tip !== r.tip, r.id + ' kitchen note');
+  for (const field of ['ingredients','steps']) {
+   assert.equal(translated[field].length, r[field].length, r.id + ' ' + field);
+   r[field].forEach((line,i)=>{
+    assert.ok(translated[field][i] && translated[field][i] !== line, r.id + ' ' + field + ' ' + i);
+    assert.deepEqual(numbers(translated[field][i]), numbers(line), r.id + ' ' + field + ' ' + i);
+   });
+  }
+ }
 });
 test('portion changes update Hinglish method water and restore original English',()=>{
  run("SwaadfolioLanguage.set('hi-Latn')");

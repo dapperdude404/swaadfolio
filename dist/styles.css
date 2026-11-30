@@ -144,4 +144,14 @@ footer a,.back,.credits a{color:var(--rust);text-decoration:underline;text-under
 
 .cook-tools,.cook-panel{margin:1.5rem 0;padding:1.25rem;border:1px solid #ded5c8;border-radius:14px;background:#fffdf8}.cook-tools label{display:inline-flex;align-items:center;gap:.6rem;margin-left:1rem}.cook-tools select{font:inherit;padding:.4rem;border:1px solid #aaa;border-radius:6px}.cook-tools p,.cook-panel p{line-height:1.6}.cook-panel .actions{display:flex;gap:.75rem;flex-wrap:wrap}.cook-panel button:disabled{opacity:.5}
 
-.language-bar{padding-top:1rem;padding-bottom:.25rem}.language-bar label{display:flex;gap:.75rem;align-items:center;font-weight:600;flex-wrap:wrap}.language-bar select{font:inherit;min-height:44px;max-width:100%;padding:.5rem 2rem .5rem .75rem;border:1px solid #b7aa98;border-radius:8px;background:#fffdf8}.language-bar p{font-size:.9rem;line-height:1.5;color:#5b544b;margin:.5rem 0}.language-bar:focus-within{outline-offset:4px}
+/* Shared language control for the cookbook, recipe method, and cooking mode. */
+.language-bar{padding-top:1rem;padding-bottom:.25rem}
+.language-bar p{font-size:.9rem;line-height:1.5;color:#5b544b;margin:.5rem 0}
+.language-control{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem .7rem;font-size:.875rem;font-weight:650}
+.language-select{position:relative;display:inline-block;max-width:100%}
+.language-select::after{content:"";position:absolute;right:.9rem;top:calc(50% - .2rem);width:.42rem;height:.42rem;border:solid #604d40;border-width:0 2px 2px 0;transform:rotate(45deg);pointer-events:none}
+.language-select select{appearance:none;font:inherit;color:var(--ink);min-height:44px;max-width:100%;padding:.5rem 2rem .5rem .75rem;border:1px solid #b7aa98;border-radius:8px;background:#fffdf8}
+.recipe-section-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem 1rem}
+.recipe-section-heading h2,.recipe-section-heading p{margin:0}
+.recipe-section-heading .language-control{color:var(--muted)}
+@media(max-width:34rem){.recipe-section-heading{align-items:flex-start;flex-direction:column}}

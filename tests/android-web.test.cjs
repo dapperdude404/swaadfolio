@@ -11,23 +11,26 @@ function boot(hash='#recipe/besan-chilla',storage={}) {
 }
 function change(w,selector,value) {const el=w.document.querySelector(selector);el.value=value;el.dispatchEvent(new w.Event('change',{bubbles:true}));}
 test('Android origin: cooking navigation, checklist, six portions and language switching stay consistent',()=>{
- const dom=boot(),w=dom.window,d=w.document;
+ const dom=boot('#recipe/besan-chilla',{'swaadfolio.v1.language':'en'}),w=dom.window,d=w.document;
  d.querySelector('[data-cook-start]').click();
  assert.equal(d.querySelector('[data-cook-prev]').disabled,true);
  d.querySelector('[data-cook-next]').click();
  assert.match(d.querySelector('.cook-panel').textContent,/Step 2 of 4/);
  d.querySelector('[data-ingredient]').click();
  change(w,'[data-portions]','6');
- change(w,'#language','hi-Latn');
+ change(w,'#cooking-language','hi-Latn');
+ assert.equal(d.querySelector('#language').value,'hi-Latn');
+ assert.equal(d.querySelector('#method-language').value,'hi-Latn');
  assert.match(d.querySelector('.steps').textContent,/2.25 cup paani/);
- assert.match(d.querySelector('.ingredients').textContent,/2.25 cup water/);
+ assert.match(d.querySelector('.ingredients').textContent,/2.25 cup paani/);
  assert.match(d.querySelector('.cook-panel').textContent,/Step 2 \/ 4/);
  assert.equal(d.querySelector('[data-ingredient]').checked,true);
  d.querySelector('[data-cook-prev]').click();
  assert.match(d.querySelector('.cook-panel').textContent,/2.25 cup paani/);
  for(let i=0;i<3;i++)d.querySelector('[data-cook-next]').click();
  assert.equal(d.querySelector('[data-cook-next]').disabled,true);
- change(w,'#language','en');
+ change(w,'#method-language','en');
+ assert.equal(d.querySelector('#cooking-language').value,'en');
  assert.match(d.querySelector('.steps').textContent,/2.25 cup water/);
  change(w,'[data-portions]','2');
  assert.match(d.querySelector('.steps').textContent,/¾ cup water/);
@@ -45,4 +48,41 @@ test('Android origin: saved recipes and language survive a new document; persona
  const search=d.querySelector('#search');search.value='pyaaz';search.dispatchEvent(new restored.window.Event('input'));
  assert.ok(d.querySelectorAll('#grid .card').length>0);
  restored.window.close();
+});
+test('Dal Tadka opens in Hinglish and the method selector changes the recipe without clearing its checklist',()=>{
+ const dom=boot('#recipe/dal-tadka'),w=dom.window,d=w.document;
+ assert.equal(d.documentElement.lang,'hi-Latn');
+ assert.equal(d.querySelector('#method-language').value,'hi-Latn');
+ assert.match(d.querySelector('.ingredients').textContent,/¾ cup toor dal/);
+ assert.match(d.querySelector('.steps').textContent,/Patile mein dal, 3 cups paani aur haldi/);
+ assert.match(d.querySelector('.note').textContent,/Agar zyada gaadhi lage/);
+ d.querySelector('[data-ingredient]').click();
+ change(w,'#method-language','en');
+ assert.equal(d.querySelector('#language').value,'en');
+ assert.match(d.querySelector('.steps').textContent,/Rinse the dal/);
+ assert.equal(d.querySelector('[data-ingredient]').checked,true);
+ for (const [lang, heading] of [['es','Preparación'],['fr','Préparation']]) {
+  change(w,'#method-language',lang);
+  assert.equal(d.querySelector('.recipe-section-heading h2').textContent,heading);
+  assert.equal(d.querySelector('.steps').lang,'en');
+  assert.match(d.querySelector('.steps').textContent,/Rinse the dal/);
+ }
+ change(w,'#method-language','hi-Latn');
+ assert.match(d.querySelector('.steps').textContent,/Patile mein dal/);
+ assert.equal(w.localStorage.getItem('swaadfolio.v1.language'),'hi-Latn');
+ dom.window.close();
+});
+
+test('personal recipe editor keeps draft text and stable course values across language changes',()=>{
+ const dom=boot('#add'),w=dom.window,d=w.document;
+ const name=d.querySelector('[name=name]'),course=d.querySelector('[name=course]');
+ assert.match(d.querySelector('#editor h1').textContent,/Apni recipe jodein/);
+ name.value='Aaj ka lunch';
+ course.value='Mains';
+ assert.equal(course.selectedOptions[0].textContent,'Mukhya khana');
+ change(w,'#language','en');
+ assert.equal(name.value,'Aaj ka lunch');
+ assert.equal(course.value,'Mains');
+ assert.equal(course.selectedOptions[0].textContent,'Mains');
+ dom.window.close();
 });
