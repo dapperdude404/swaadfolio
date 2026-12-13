@@ -2953,5 +2953,468 @@ const SwaadfolioRecipes = [
     "tip": "Stir along the bottom, where the fine rice tends to settle as it thickens.",
     "country": "IN",
     "photo": false
+  },
+  {
+    "id": "bajra-khichdi",
+    "name": "Bajra Khichdi",
+    "region": "Haryana",
+    "course": "Mains",
+    "minutes": 65,
+    "servings": 4,
+    "difficulty": "Easy",
+    "description": "Cracked pearl millet and moong dal cooked soft and finished with cumin ghee.",
+    "ingredients": [
+      "¾ cup cracked pearl millet",
+      "½ cup split yellow mung dal",
+      "4 cups water, plus more if needed",
+      "½ tsp salt",
+      "1 tbsp ghee",
+      "½ tsp cumin seeds"
+    ],
+    "steps": [
+      "Rinse the millet and dal. Bring them to a boil with the measured water in a deep pot.",
+      "Reduce to a gentle simmer and partially cover. Cook for 35–50 minutes, stirring the bottom occasionally, until the grains crush easily. Add hot water as needed.",
+      "Stir in salt. Heat ghee in a small pan, let cumin sizzle and pour over the khichdi."
+    ],
+    "tip": "Use cracked, rather than whole, millet for this pot-cooked version.",
+    "country": "IN",
+    "photo": false
+  },
+  {
+    "id": "ghugni",
+    "name": "Ghugni",
+    "region": "West Bengal",
+    "course": "Snacks",
+    "minutes": 35,
+    "servings": 4,
+    "difficulty": "Easy",
+    "description": "Cooked white peas in a thick masala, with fresh onion and lime on top.",
+    "ingredients": [
+      "3 cups fully cooked white peas, drained",
+      "1 tbsp oil",
+      "½ tsp cumin seeds",
+      "¾ cup finely chopped onion, divided",
+      "1 tsp grated ginger",
+      "¾ cup chopped tomatoes",
+      "½ tsp ground coriander",
+      "½ tsp salt",
+      "1 cup water",
+      "1 tbsp lime juice"
+    ],
+    "steps": [
+      "Heat oil and sizzle cumin. Add most of the onion and cook until golden, then stir in ginger.",
+      "Add tomatoes, coriander powder and salt. When the tomatoes soften, stir in the peas and water.",
+      "Simmer for 12–15 minutes. Crush some peas against the pan to thicken it. Top with the remaining onion and lime."
+    ],
+    "tip": "Keep the cooked peas mostly whole so each spoonful has some bite.",
+    "country": "IN",
+    "photo": false
+  },
+  {
+    "id": "sarva-pindi",
+    "name": "Sarva Pindi",
+    "region": "Telangana",
+    "course": "Snacks",
+    "minutes": 65,
+    "servings": 4,
+    "difficulty": "Moderate",
+    "description": "A pan-patted rice flour pancake with sesame, chana dal and green chilli.",
+    "ingredients": [
+      "1½ cups rice flour",
+      "¼ cup split chickpeas",
+      "1 cup water for soaking",
+      "¾ cup water for dough, as needed",
+      "1 tbsp sesame seeds",
+      "1 tbsp grated ginger",
+      "1 green chilli, finely chopped",
+      "½ tsp salt",
+      "2 tbsp oil"
+    ],
+    "steps": [
+      "Soak the chana dal for 30 minutes in the soaking water. Drain well and mix with flour, sesame, ginger, chilli and salt.",
+      "Add the dough water gradually until the dough is soft enough to pat. Oil a cool pan, pat half the dough into a thin round and make a few holes with a finger.",
+      "Drizzle some oil into the holes. Cover and cook on medium-low heat until the top sets and the base is crisp. Lift out and repeat with the remaining dough in the cooled pan."
+    ],
+    "tip": "Start pressing each round before turning on the heat.",
+    "country": "IN",
+    "photo": false
+  },
+  {
+    "id": "dhuska",
+    "name": "Dhuska",
+    "region": "Jharkhand",
+    "course": "Snacks",
+    "minutes": 285,
+    "servings": 4,
+    "difficulty": "Moderate",
+    "description": "Soft-centred rice and lentil rounds, fried until golden at the edges.",
+    "ingredients": [
+      "1 cup short-grain rice",
+      "½ cup split chickpeas",
+      "3 cups water, for soaking",
+      "½ cup water, for grinding as needed",
+      "1 green chilli",
+      "1 tsp grated ginger",
+      "½ tsp salt",
+      "2 cups oil for frying, or enough for a deep layer"
+    ],
+    "steps": [
+      "Rinse the rice and dal and soak for 4 hours. Drain thoroughly.",
+      "Grind with chilli, ginger and just enough grinding water for a thick pourable batter. Stir in salt.",
+      "Pour small ladlefuls close to the surface of medium-hot oil. Fry a few at a time, turning until golden and fully cooked in the middle. Drain and serve hot."
+    ],
+    "tip": "Fry one small round first to check the batter and cut it open to check the centre.",
+    "country": "IN",
+    "photo": false
+  },
+  {
+    "id": "matar-nimona",
+    "name": "Matar Ka Nimona",
+    "region": "Uttar Pradesh",
+    "course": "Mains",
+    "minutes": 40,
+    "servings": 4,
+    "difficulty": "Easy",
+    "description": "Crushed green peas simmered with potatoes and cumin in a thick curry.",
+    "ingredients": [
+      "2 cups green peas",
+      "1 cup peeled potato cubes",
+      "1½ tbsp oil",
+      "½ tsp cumin seeds",
+      "1 tsp grated ginger",
+      "1 green chilli, chopped",
+      "¼ tsp turmeric",
+      "1½ cups water",
+      "½ tsp salt"
+    ],
+    "steps": [
+      "Pulse the peas in a food processor until coarsely crushed. Keep a few whole for texture.",
+      "Sizzle cumin in hot oil. Add ginger, chilli and turmeric, then stir in the potatoes and crushed peas. Sauté for 4–5 minutes.",
+      "Add water and salt. Cover and simmer until the potatoes are tender and the peas thicken the gravy, about 15–20 minutes."
+    ],
+    "tip": "Stop pulsing while you can still see pieces of peas.",
+    "country": "IN",
+    "photo": false
+  },
+  {
+    "id": "mizo-pumpkin-leaves",
+    "name": "Mizo Pumpkin Leaf Stew",
+    "region": "Mizoram",
+    "course": "Sides",
+    "minutes": 30,
+    "servings": 4,
+    "difficulty": "Easy",
+    "description": "A mild broth with tender pumpkin leaves, squash and green chilli.",
+    "ingredients": [
+      "3 cups tender edible pumpkin leaves, ribs removed and washed",
+      "1 cup peeled pumpkin cubes",
+      "2½ cups water",
+      "2 cloves garlic, crushed",
+      "1 green chilli, slit",
+      "½ tsp salt"
+    ],
+    "steps": [
+      "Bring water, garlic and chilli to a gentle boil. Add pumpkin and simmer for 8–10 minutes.",
+      "Roughly chop the prepared leaves and stir into the pot with salt.",
+      "Simmer until both the leaves and squash are tender. Serve with the broth and plain rice."
+    ],
+    "tip": "Use only tender pumpkin leaves sold for cooking. Removing the tough ribs makes the stew easier to eat.",
+    "country": "IN",
+    "photo": false
+  },
+  {
+    "id": "vegetable-besara",
+    "name": "Vegetable Besara",
+    "region": "Odisha",
+    "course": "Sides",
+    "minutes": 40,
+    "servings": 4,
+    "difficulty": "Easy",
+    "description": "Pumpkin, potato and eggplant in an Odia-style mustard and garlic gravy.",
+    "ingredients": [
+      "1 cup peeled pumpkin cubes",
+      "1 cup peeled potato cubes",
+      "1 cup cubed eggplant",
+      "1½ tbsp yellow mustard seeds",
+      "3 cloves garlic",
+      "1 green chilli",
+      "1½ cups water, divided",
+      "1 tbsp mustard oil",
+      "¼ tsp turmeric",
+      "½ tsp salt"
+    ],
+    "steps": [
+      "Soak mustard seeds in a little of the measured water for 15 minutes. Blend with garlic and chilli into a paste.",
+      "Heat mustard oil and toss the potatoes with turmeric and salt. Add most of the remaining water, cover and simmer until the potatoes start to soften.",
+      "Stir in pumpkin and eggplant and simmer until tender. Add mustard paste and the remaining water and simmer gently for 4–5 minutes."
+    ],
+    "tip": "Add the mustard paste near the end for a fresher mustard flavour.",
+    "country": "IN",
+    "photo": false
+  },
+  {
+    "id": "nadru-yakhni",
+    "name": "Nadru Yakhni",
+    "region": "Jammu and Kashmir",
+    "course": "Sides",
+    "minutes": 45,
+    "servings": 4,
+    "difficulty": "Easy",
+    "description": "Tender lotus stem in a Kashmiri-style yogurt gravy with fennel and dried ginger.",
+    "ingredients": [
+      "350 g lotus stem, peeled and sliced",
+      "3 cups water for boiling",
+      "1 cup plain full-fat yogurt",
+      "1 tsp rice flour",
+      "1 tsp ground fennel",
+      "½ tsp ground dried ginger",
+      "½ tsp salt",
+      "1 tbsp ghee",
+      "2 green cardamom pods, cracked"
+    ],
+    "steps": [
+      "Rinse the lotus stem slices, including the holes. Simmer in water until tender, then drain and reserve ½ cup of the cooking water.",
+      "Whisk yogurt, rice flour, fennel, dried ginger and salt. Stir in the reserved water after it cools slightly.",
+      "Warm ghee with cardamom on low heat. Pour in the yogurt mixture while stirring. When it gently bubbles, add lotus stem and simmer for 6–8 minutes."
+    ],
+    "tip": "Stir continuously until the yogurt starts to simmer to keep the gravy smooth.",
+    "country": "IN",
+    "photo": false
+  },
+  {
+    "id": "lemon-sevai",
+    "name": "Lemon Sevai",
+    "region": "Tamil Nadu",
+    "course": "Breakfast",
+    "minutes": 25,
+    "servings": 3,
+    "difficulty": "Easy",
+    "description": "Rice noodles tossed with lemon, turmeric and a mustard and urad dal tadka.",
+    "ingredients": [
+      "180 g dried plain rice sevai",
+      "1½ tbsp oil",
+      "½ tsp mustard seeds",
+      "1 tsp skinned split urad dal",
+      "6 curry leaves, dried well if rinsed",
+      "¼ tsp turmeric",
+      "½ tsp salt",
+      "2 tbsp lemon juice"
+    ],
+    "steps": [
+      "Cook the sevai according to the packet until tender. Drain well and separate the strands with a fork.",
+      "Heat oil, pop mustard seeds and fry urad dal until golden. Add curry leaves and turmeric.",
+      "Fold in sevai and salt and warm through. Turn off the heat and mix in lemon juice."
+    ],
+    "tip": "Drain the sevai promptly once tender so the strands stay separate.",
+    "country": "IN",
+    "photo": false
+  },
+  {
+    "id": "mutta-roast",
+    "name": "Kerala Mutta Roast",
+    "region": "Kerala",
+    "course": "Mains",
+    "minutes": 40,
+    "servings": 4,
+    "difficulty": "Easy",
+    "description": "Hard-boiled eggs in a browned onion and tomato masala with curry leaves.",
+    "ingredients": [
+      "4 eggs",
+      "2 tbsp coconut oil",
+      "8 curry leaves, dried well if rinsed",
+      "2 cups thinly sliced onions",
+      "1 tbsp ginger-garlic paste",
+      "1 cup chopped tomatoes",
+      "½ tsp red chilli powder",
+      "½ tsp garam masala",
+      "½ tsp salt",
+      "¼ cup water"
+    ],
+    "steps": [
+      "Cover the eggs with water in a saucepan and bring to a boil. Simmer for 10–12 minutes until the whites and yolks are firm. Cool under cold water and peel.",
+      "Heat oil and add curry leaves and onions. Cook until deep golden, then fry the ginger-garlic paste briefly.",
+      "Add tomato, chilli, garam masala and salt. Cook until jammy, adding the water as needed. Halve the eggs, nestle them into the masala and warm through."
+    ],
+    "tip": "Use a wide pan so the sliced onions brown evenly.",
+    "country": "IN",
+    "photo": false,
+    "diet": "Egg"
+  },
+  {
+    "id": "fish-moilee",
+    "name": "Kerala Fish Moilee",
+    "region": "Kerala",
+    "course": "Mains",
+    "minutes": 35,
+    "servings": 4,
+    "difficulty": "Easy",
+    "description": "White fish in a mild coconut milk gravy scented with ginger and curry leaves.",
+    "ingredients": [
+      "500 g firm white fish fillets, cut into large pieces",
+      "¼ tsp turmeric",
+      "¾ tsp salt, divided",
+      "1½ tbsp coconut oil, divided",
+      "¾ cup thinly sliced onion",
+      "1 tbsp ginger cut into thin strips",
+      "1 green chilli, slit",
+      "8 curry leaves, dried well if rinsed",
+      "1½ cups thin coconut milk",
+      "½ cup thick coconut milk",
+      "1 tomato, cut into wedges"
+    ],
+    "steps": [
+      "Pat the fish dry. Rub with turmeric and half the salt, then briefly sear both sides in half the oil. Set aside to finish in the gravy.",
+      "Heat remaining oil and soften onion, ginger, chilli and curry leaves without browning. Add thin coconut milk and remaining salt and bring to a gentle simmer.",
+      "Add fish and tomato and simmer gently. Stir in thick coconut milk near the end and heat until the thickest part of the fish reaches 63°C."
+    ],
+    "tip": "Shake the pan gently to move the sauce around the fish without breaking the pieces.",
+    "country": "IN",
+    "photo": false,
+    "diet": "Fish"
+  },
+  {
+    "id": "shorshe-machh",
+    "name": "Shorshe Machh",
+    "region": "West Bengal",
+    "course": "Mains",
+    "minutes": 40,
+    "servings": 4,
+    "difficulty": "Moderate",
+    "description": "Bengali-style fish cooked in a pungent mustard and green chilli gravy.",
+    "ingredients": [
+      "500 g firm fish steaks or thick fillets",
+      "½ tsp turmeric, divided",
+      "¾ tsp salt, divided",
+      "2 tbsp yellow mustard seeds",
+      "2 green chillies, divided",
+      "1 cup water, divided",
+      "2 tbsp mustard oil, divided",
+      "¼ tsp nigella seeds"
+    ],
+    "steps": [
+      "Soak the mustard in a little of the measured water for 15 minutes. Grind with 1 chilli and enough of that water for a smooth paste.",
+      "Pat fish dry and coat with half the turmeric and salt. Briefly sear both sides in half the oil and remove from the pan.",
+      "In the remaining oil, sizzle kalonji and the remaining chilli, slit lengthwise. Add mustard paste, the rest of the turmeric, salt and water. Bring to a gentle simmer.",
+      "Return the fish and cook gently until the thickest part reaches 63°C. Serve with steamed rice."
+    ],
+    "tip": "If you use bone-in steaks, let diners know to watch for small bones.",
+    "country": "IN",
+    "photo": false,
+    "diet": "Fish"
+  },
+  {
+    "id": "gongura-chicken",
+    "name": "Gongura Chicken",
+    "region": "Andhra Pradesh",
+    "course": "Mains",
+    "minutes": 50,
+    "servings": 4,
+    "difficulty": "Easy",
+    "description": "Chicken in a tangy gravy with gongura leaves and a browned onion masala.",
+    "ingredients": [
+      "600 g boneless chicken thighs, cubed",
+      "1½ cups washed, chopped gongura leaves",
+      "2 tbsp oil, divided",
+      "1 cup finely chopped onion",
+      "1 tbsp ginger-garlic paste",
+      "1 tsp ground coriander",
+      "½ tsp red chilli powder",
+      "¼ tsp turmeric",
+      "¾ tsp salt",
+      "¾ cup water"
+    ],
+    "steps": [
+      "Wilt the gongura in a little of the oil. Mash the leaves roughly and set aside.",
+      "Heat the remaining oil and brown the onion over medium heat. Fry ginger-garlic paste briefly, then stir in chicken, coriander, chilli, turmeric and salt.",
+      "Add water and simmer covered, stirring occasionally, until the thickest chicken piece reaches 74°C. Stir in the gongura and simmer for 3 minutes."
+    ],
+    "tip": "Add the cooked greens gradually if you prefer a gentler tang.",
+    "country": "IN",
+    "photo": false,
+    "diet": "Chicken"
+  },
+  {
+    "id": "chicken-sukka",
+    "name": "Mangalorean Chicken Sukka",
+    "region": "Karnataka Coast",
+    "course": "Mains",
+    "minutes": 50,
+    "servings": 4,
+    "difficulty": "Easy",
+    "description": "Chicken tossed in a thick toasted coconut masala with curry leaves.",
+    "ingredients": [
+      "600 g boneless chicken thighs, cubed",
+      "¾ cup grated fresh coconut",
+      "2 tsp coriander seeds",
+      "½ tsp cumin seeds",
+      "3 dried Kashmiri chillies",
+      "2 tbsp oil",
+      "1 cup finely chopped onion",
+      "1 tbsp ginger-garlic paste",
+      "8 curry leaves, dried well if rinsed",
+      "¾ tsp salt",
+      "¾ cup water, divided"
+    ],
+    "steps": [
+      "Toast coriander, cumin and chillies in a dry pan until fragrant. Toast coconut separately until light golden. Grind the spices with half the coconut and a little water.",
+      "Heat oil, add curry leaves and brown the onion. Stir in ginger-garlic paste, ground masala, salt and chicken.",
+      "Add remaining water and simmer covered until the thickest chicken pieces reach 74°C. Uncover and stir in the remaining coconut. Cook until the sauce clings to the chicken."
+    ],
+    "tip": "Add the last of the toasted coconut near the end to keep some texture.",
+    "country": "IN",
+    "photo": false,
+    "diet": "Chicken"
+  },
+  {
+    "id": "sol-kadhi",
+    "name": "Sol Kadhi",
+    "region": "Goa",
+    "course": "Drinks",
+    "minutes": 35,
+    "servings": 4,
+    "difficulty": "Easy",
+    "description": "A chilled kokum and coconut milk drink with a little fresh coriander.",
+    "ingredients": [
+      "8 dried unsweetened kokum rinds",
+      "1 cup warm water",
+      "2 cups chilled unsweetened coconut milk",
+      "1 small garlic clove, crushed",
+      "¼ tsp salt, to taste",
+      "1 tbsp finely chopped coriander leaves"
+    ],
+    "steps": [
+      "Soak kokum in warm water for 25 minutes. Press the softened rinds to release their colour and flavour, then strain and let the liquid cool.",
+      "Mix coconut milk with crushed garlic and salt. Stir in the kokum liquid gradually, tasting for tang.",
+      "Strain again if you prefer a smooth drink. Stir in coriander and serve chilled."
+    ],
+    "tip": "Kokum varies in sourness, so save some of the extract until after tasting.",
+    "country": "IN",
+    "photo": false
+  },
+  {
+    "id": "panakam",
+    "name": "Panakam",
+    "region": "Tamil Nadu",
+    "course": "Drinks",
+    "minutes": 15,
+    "servings": 4,
+    "difficulty": "Easy",
+    "description": "A jaggery and lime cooler with dry ginger, cardamom and a little pepper.",
+    "ingredients": [
+      "⅓ cup grated jaggery",
+      "3 cups cold drinking water",
+      "2 tbsp lime juice",
+      "¼ tsp ground dried ginger",
+      "¼ tsp ground cardamom",
+      "⅛ tsp ground black pepper"
+    ],
+    "steps": [
+      "Stir jaggery into the water until it dissolves. Strain through a fine sieve into a jug.",
+      "Stir in lime juice, ginger, cardamom and black pepper. Taste and adjust with a little water or lime.",
+      "Stir once more before pouring into glasses. Serve cold."
+    ],
+    "tip": "Finely grate the jaggery so it dissolves quickly in cold water.",
+    "country": "IN",
+    "photo": false
   }
 ];

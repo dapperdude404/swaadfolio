@@ -2066,5 +2066,319 @@ const SwaadfolioHinglish = {
       "Cheeni aur elaichi ghulne tak milayein. Katoriyon mein daal kar thoda thanda karein aur 2 ghante fridge mein rakhein. Upar pista daalein."
     ],
     "tip": "Neeche tak chamach chalayein, gaadhi hote waqt bareek chawal neeche baithte hain."
+  },
+  "bajra-khichdi": {
+    "description": "Dardara bajra aur moong dal narm paka kar jeera-ghee ka tadka lagayein.",
+    "ingredients": [
+      "¾ cup dardara bajra",
+      "½ cup dhuli peeli moong dal",
+      "4 cups paani, zarurat par aur",
+      "½ chhota chamach namak",
+      "1 bada chamach ghee",
+      "½ chhota chamach jeera"
+    ],
+    "steps": [
+      "Bajra aur dal dho lein. Gehre bartan mein naape paani ke saath ubaalein.",
+      "Aanch kam karein aur thoda dhak dein. Neeche se beech-beech mein hilate hue 35–50 minute pakayein, jab tak dane aasani se dab jayein. Zarurat par garam paani daalein.",
+      "Namak milayein. Chhote pan mein ghee garam karke jeera chatkayein aur khichdi par daalein."
+    ],
+    "tip": "Is patile wali khichdi ke liye sabut bajra ki jagah dardara bajra lein."
+  },
+  "ghugni": {
+    "description": "Pake safed matar gaadhe masale mein, upar kacha pyaaz aur nimbu.",
+    "ingredients": [
+      "3 cups poori tarah pake safed matar, chhane hue",
+      "1 bada chamach tel",
+      "½ chhota chamach jeera",
+      "¾ cup bareek kata pyaaz, bhunne aur upar daalne ke liye",
+      "1 chhota chamach kaddukas adrak",
+      "¾ cup kate tamatar",
+      "½ chhota chamach dhaniya powder",
+      "½ chhota chamach namak",
+      "1 cup paani",
+      "1 bada chamach nimbu ka ras"
+    ],
+    "steps": [
+      "Tel garam karke jeera chatkayein. Zyada pyaaz daal kar sunhera bhunein, phir adrak milayein.",
+      "Tamatar, dhaniya powder aur namak daalein. Tamatar narm ho jayein to matar aur paani milayein.",
+      "Dheemi aanch par 12–15 minute pakayein. Thode matar bartan ke kinare par daba kar gravy gaadhi karein. Upar bacha pyaaz aur nimbu daalein."
+    ],
+    "tip": "Zyada matar sabut rakhein, har chamach mein danon ka texture milega."
+  },
+  "sarva-pindi": {
+    "description": "Chawal ke aate ki kurkuri roti, til, chana dal aur hari mirch ke saath.",
+    "ingredients": [
+      "1½ cups chawal ka atta",
+      "¼ cup chana dal",
+      "1 cup paani, dal bhigone ke liye",
+      "¾ cup paani, dough banane ke liye zarurat bhar",
+      "1 bada chamach til",
+      "1 bada chamach kaddukas adrak",
+      "1 hari mirch, bareek kati",
+      "½ chhota chamach namak",
+      "2 bada chamach tel"
+    ],
+    "steps": [
+      "Chana dal bhigone wale paani mein 30 minute rakhein. Achhe se chhan kar atta, til, adrak, mirch aur namak milayein.",
+      "Dough ka paani thoda-thoda daal kar dabane layak narm dough banayein. Thande pan mein tel laga kar aadha dough patla gol phailayein aur ungli se thode chhed karein.",
+      "Chhedon mein thoda tel daalein. Dhak kar medium-low aanch par pakayein, jab tak upar jam jaye aur neeche kurkura ho. Nikaal kar thande pan mein bache dough se wahi karein."
+    ],
+    "tip": "Har roti pan mein phailane ke baad hi gas jalayein."
+  },
+  "dhuska": {
+    "description": "Chawal aur dal ke dhuske, beech mein narm aur kinaron par sunhere.",
+    "ingredients": [
+      "1 cup chhote dane wale chawal",
+      "½ cup chana dal",
+      "3 cups paani, bhigone ke liye",
+      "½ cup paani, peesne ke liye zarurat bhar",
+      "1 hari mirch",
+      "1 chhota chamach kaddukas adrak",
+      "½ chhota chamach namak",
+      "2 cups tel, talne ke liye pan mein kaafi"
+    ],
+    "steps": [
+      "Chawal aur dal dhokar 4 ghante bhigoyein. Achhe se chhan lein.",
+      "Mirch, adrak aur zarurat bhar peesne ka paani daal kar gaadha, karchhi se bahne wala batter peesein. Namak milayein.",
+      "Medium-garam tel ki satah ke paas se chhoti karchhi bhar batter daalein. Thode dhuske ek saath palat kar sunhere aur beech tak paka lein. Tel chhan kar garam serve karein."
+    ],
+    "tip": "Pehle ek chhota dhuska tal kar batter dekhein. Use kaat kar dekhein ki beech tak pak gaya hai."
+  },
+  "matar-nimona": {
+    "description": "Dardare hare matar ki gaadhi gravy, aloo aur jeera ke saath.",
+    "ingredients": [
+      "2 cups hare matar",
+      "1 cup chhile aloo ke cubes",
+      "1½ bada chamach tel",
+      "½ chhota chamach jeera",
+      "1 chhota chamach kaddukas adrak",
+      "1 hari mirch, kati hui",
+      "¼ chhota chamach haldi",
+      "1½ cups paani",
+      "½ chhota chamach namak"
+    ],
+    "steps": [
+      "Matar dardare pees lein. Texture ke liye thode sabut rehne dein.",
+      "Garam tel mein jeera chatkayein. Adrak, mirch aur haldi daal kar aloo aur pise matar milayein. 4–5 minute bhunein.",
+      "Paani aur namak daalein. Dhak kar lagbhag 15–20 minute pakayein, jab tak aloo narm aur matar se gravy gaadhi ho jaye."
+    ],
+    "tip": "Peeste waqt thode matar ke tukde dikhte rahein, tab ruk jaayein."
+  },
+  "mizo-pumpkin-leaves": {
+    "description": "Komal kaddu ke patton aur kaddu ka halka shorba, hari mirch ke saath.",
+    "ingredients": [
+      "3 cups khane layak narm kaddu ke patte, moti nasen hata kar dhule hue",
+      "1 cup chhile kaddu ke cubes",
+      "2½ cups paani",
+      "2 cloves lehsun ki kali, kuti hui",
+      "1 hari mirch, cheera lagaya",
+      "½ chhota chamach namak"
+    ],
+    "steps": [
+      "Paani, lehsun aur mirch ubaalein. Kaddu daal kar 8–10 minute halki aanch par pakayein.",
+      "Tayyar patte mote-mote kaat kar namak ke saath bartan mein milayein.",
+      "Patte aur kaddu dono narm hone tak halki aanch par pakayein. Shorbe aur saada chawal ke saath serve karein."
+    ],
+    "tip": "Pakane ke liye milne wale narm kaddu ke patte lein. Moti nasen hataane se khana aasaan rahega."
+  },
+  "vegetable-besara": {
+    "description": "Kaddu, aloo aur baingan, rai-lehsun ki Odia andaaz wali gravy mein.",
+    "ingredients": [
+      "1 cup chhile kaddu ke cubes",
+      "1 cup chhile aloo ke cubes",
+      "1 cup baingan ke cubes",
+      "1½ bada chamach peeli rai",
+      "3 cloves lehsun ki kali",
+      "1 hari mirch",
+      "1½ cups paani, peesne aur gravy ke liye",
+      "1 bada chamach sarson ka tel",
+      "¼ chhota chamach haldi",
+      "½ chhota chamach namak"
+    ],
+    "steps": [
+      "Rai ko naape hue thode paani mein 15 minute bhigoyein. Lehsun aur mirch ke saath paste peesein.",
+      "Sarson tel garam kar ke aloo, haldi aur namak milayein. Bache paani ka zyada hissa daal kar dhakein aur aloo narm hone lagein tab tak pakayein.",
+      "Kaddu aur baingan daal kar narm pakayein. Rai ka paste aur bacha paani daal kar 4–5 minute halki aanch par pakayein."
+    ],
+    "tip": "Rai ka paste aakhir ke paas daalein, rai ka taaza swaad rahega."
+  },
+  "nadru-yakhni": {
+    "description": "Narm kamal kakdi, saunf-sonth wali Kashmiri andaaz ki dahi gravy mein.",
+    "ingredients": [
+      "350 g chhili kati kamal kakdi",
+      "3 cups paani, ubaalne ke liye",
+      "1 cup saada full-fat dahi",
+      "1 chhota chamach chawal ka atta",
+      "1 chhota chamach saunf powder",
+      "½ chhota chamach sonth powder",
+      "½ chhota chamach namak",
+      "1 bada chamach ghee",
+      "2 hari elaichi, halki kuti"
+    ],
+    "steps": [
+      "Kamal kakdi ke tukde aur unke chhed achhe se dho lein. Paani mein narm pakayein, phir chhan kar ½ cup pakane ka paani bachayein.",
+      "Dahi, chawal ka atta, saunf, sonth aur namak phentein. Bachaya paani halka thanda ho to mila dein.",
+      "Dheemi aanch par ghee aur elaichi garam karein. Hilate hue dahi ka mix daalein. Halki ubaal aaye to kamal kakdi daal kar 6–8 minute pakayein."
+    ],
+    "tip": "Dahi mein halki ubaal aane tak lagataar hilayein, gravy smooth rahegi."
+  },
+  "lemon-sevai": {
+    "description": "Chawal ki sevai mein nimbu, haldi aur rai-urad dal ka tadka.",
+    "ingredients": [
+      "180 g sukhi saada chawal ki sevai",
+      "1½ bada chamach tel",
+      "½ chhota chamach rai",
+      "1 chhota chamach dhuli urad dal",
+      "6 kadi patte, dhoye hon to sukha lein",
+      "¼ chhota chamach haldi",
+      "½ chhota chamach namak",
+      "2 bada chamach nimbu ka ras"
+    ],
+    "steps": [
+      "Sevai ko packet ke hisaab se narm pakayein. Achhe se chhan kar fork se reshe alag karein.",
+      "Tel garam karke rai chatkayein aur urad dal sunheri bhunein. Kadi patte aur haldi daalein.",
+      "Sevai aur namak halke se mila kar garam karein. Gas band karke nimbu ka ras milayein."
+    ],
+    "tip": "Sevai narm hote hi chhan lein, reshe alag rahenge."
+  },
+  "mutta-roast": {
+    "description": "Uble ande, bhune pyaaz-tamatar aur kadi patte ke masale mein.",
+    "ingredients": [
+      "4 ande",
+      "2 bada chamach nariyal ka tel",
+      "8 kadi patte, dhoye hon to sukha lein",
+      "2 cups patle kate pyaaz",
+      "1 bada chamach adrak-lehsun paste",
+      "1 cup kate tamatar",
+      "½ chhota chamach lal mirch powder",
+      "½ chhota chamach garam masala",
+      "½ chhota chamach namak",
+      "¼ cup paani"
+    ],
+    "steps": [
+      "Ande saucepan mein paani se dhak kar ubaalein. 10–12 minute halki aanch par pakayein, jab tak safedi aur zardi jam jayein. Thande paani se thanda karke chilka utaarein.",
+      "Tel garam kar ke kadi patte aur pyaaz daalein. Gehra sunhera bhunein, phir adrak-lehsun paste thoda bhunein.",
+      "Tamatar, mirch, garam masala aur namak daalein. Zarurat bhar paani daal kar masala gaadha pakayein. Ande aadhe kaat kar masale mein rakhein aur garam karein."
+    ],
+    "tip": "Chaudha pan lein, pyaaz barabar bhunega."
+  },
+  "fish-moilee": {
+    "description": "Safed machhli, adrak aur kadi patte ki khushboo wali halki nariyal doodh gravy mein.",
+    "ingredients": [
+      "500 g sakht gosht wali safed machhli ke fillet, bade tukde",
+      "¼ chhota chamach haldi",
+      "¾ chhota chamach namak, machhli aur gravy ke liye",
+      "1½ bada chamach nariyal ka tel, machhli aur gravy ke liye",
+      "¾ cup patla kata pyaaz",
+      "1 bada chamach patli lambi kati adrak",
+      "1 hari mirch, cheera lagaya",
+      "8 kadi patte, dhoye hon to sukha lein",
+      "1½ cups patla nariyal doodh",
+      "½ cup gaadha nariyal doodh",
+      "1 tamatar, lambe tukdon mein"
+    ],
+    "steps": [
+      "Machhli ponch kar sukha lein. Haldi aur aadha namak laga kar aadhe tel mein dono taraf thodi der sekein. Gravy mein poori pakane ke liye alag rakhein.",
+      "Bacha tel garam karein. Pyaaz, adrak, mirch aur kadi patte bina rang badle narm karein. Patla nariyal doodh aur bacha namak daal kar halki ubaal laayein.",
+      "Machhli aur tamatar daal kar halki aanch par pakayein. Aakhir ke paas gaadha nariyal doodh milayein aur machhli ke sabse mote hisse mein 63°C hone tak garam karein."
+    ],
+    "tip": "Pan ko halka hila kar gravy machhli ke aas-paas phailayein, tukde nahi tootenge."
+  },
+  "shorshe-machh": {
+    "description": "Bengali andaaz ki machhli, teekhi rai aur hari mirch ki gravy mein.",
+    "ingredients": [
+      "500 g sakht gosht wali machhli ke steaks ya mote fillet",
+      "½ chhota chamach haldi, machhli aur gravy ke liye",
+      "¾ chhota chamach namak, machhli aur gravy ke liye",
+      "2 bada chamach peeli rai",
+      "2 hari mirch, ek paste aur ek gravy ke liye",
+      "1 cup paani, paste aur gravy ke liye",
+      "2 bada chamach sarson ka tel, machhli aur gravy ke liye",
+      "¼ chhota chamach kalonji"
+    ],
+    "steps": [
+      "Naape hue thode paani mein rai 15 minute bhigoyein. 1 hari mirch aur zarurat bhar usi paani ke saath smooth paste peesein.",
+      "Machhli ponch kar aadhi haldi aur aadha namak lagayein. Aadhe tel mein dono taraf thodi der sekein aur nikaalein.",
+      "Bache tel mein kalonji aur bachi hari mirch cheera laga kar chatkayein. Rai paste, bachi haldi, namak aur paani daal kar halki ubaal laayein.",
+      "Machhli wapas daal kar dheere pakayein, jab tak sabse mota hissa 63°C tak pahunche. Bhaap mein pake chawal ke saath serve karein."
+    ],
+    "tip": "Kaante wale tukde lein to khane walon ko chhote kaanton ka dhyan rakhne ko kahe dein."
+  },
+  "gongura-chicken": {
+    "description": "Gongura ke khatte patton aur bhune pyaaz ki gravy mein chicken.",
+    "ingredients": [
+      "600 g bina haddi chicken thighs, cubes mein",
+      "1½ cups dhule kate gongura ke patte",
+      "2 bada chamach tel, patton aur masale ke liye",
+      "1 cup bareek kata pyaaz",
+      "1 bada chamach adrak-lehsun paste",
+      "1 chhota chamach dhaniya powder",
+      "½ chhota chamach lal mirch powder",
+      "¼ chhota chamach haldi",
+      "¾ chhota chamach namak",
+      "¾ cup paani"
+    ],
+    "steps": [
+      "Thode tel mein gongura ke patte narm karein. Dardare mash karke alag rakhein.",
+      "Bacha tel garam kar ke pyaaz medium aanch par sunhera bhunein. Adrak-lehsun paste thoda bhunein, phir chicken, dhaniya powder, mirch, haldi aur namak milayein.",
+      "Paani daal kar dhakein. Beech-beech mein hilate hue chicken ka sabse mota tukda 74°C tak pakayein. Gongura mila kar 3 minute halki aanch par pakayein."
+    ],
+    "tip": "Khataas kam pasand ho to pake patte thode-thode karke milayein."
+  },
+  "chicken-sukka": {
+    "description": "Kadi patte aur bhune nariyal ka gaadha masala, chicken ke tukdon par lipta hua.",
+    "ingredients": [
+      "600 g bina haddi chicken thighs, cubes mein",
+      "¾ cup ghisa taza nariyal",
+      "2 chhota chamach sabut dhaniya",
+      "½ chhota chamach jeera",
+      "3 sukhi Kashmiri mirch",
+      "2 bada chamach tel",
+      "1 cup bareek kata pyaaz",
+      "1 bada chamach adrak-lehsun paste",
+      "8 kadi patte, dhoye hon to sukha lein",
+      "¾ chhota chamach namak",
+      "¾ cup paani, peesne aur pakane ke liye"
+    ],
+    "steps": [
+      "Dhaniya, jeera aur mirch sukhe pan mein khushboo aane tak bhunein. Nariyal alag se halka sunhera bhunein. Masale aadhe nariyal aur thode paani ke saath peesein.",
+      "Tel garam karke kadi patte daalein aur pyaaz sunhera bhunein. Adrak-lehsun paste, pisa masala, namak aur chicken milayein.",
+      "Bacha paani daal kar dhakein aur chicken ke sabse mote tukde 74°C tak pakayein. Dhakkan hata kar bacha nariyal milayein. Masala chicken par lipatne tak pakayein."
+    ],
+    "tip": "Bacha bhuna nariyal aakhir mein daalein, halka danedaar texture rahega."
+  },
+  "sol-kadhi": {
+    "description": "Thandi kokum aur nariyal doodh ki kadhi, thode taaze dhaniya ke saath.",
+    "ingredients": [
+      "8 sukhe bina cheeni wale kokum ke chilke",
+      "1 cup gunguna paani",
+      "2 cups thanda bina cheeni wala nariyal doodh",
+      "1 small lehsun ki chhoti kali, kuti hui",
+      "¼ chhota chamach namak, swaad ke hisaab se",
+      "1 bada chamach bareek kata hara dhaniya"
+    ],
+    "steps": [
+      "Kokum 25 minute gungune paani mein bhigoyein. Narm chilke daba kar rang aur swaad nikaalein. Chhan kar paani thanda karein.",
+      "Nariyal doodh mein kuta lehsun aur namak milayein. Kokum ka paani thoda-thoda daal kar khataas chakhte rahein.",
+      "Smooth drink pasand ho to dobara chhan lein. Dhaniya mila kar thanda serve karein."
+    ],
+    "tip": "Kokum ki khataas alag ho sakti hai, pehle chakh kar hi saara paani daalein."
+  },
+  "panakam": {
+    "description": "Gud aur nimbu ka thanda sharbat, sonth, elaichi aur halki kali mirch ke saath.",
+    "ingredients": [
+      "⅓ cup ghisa gud",
+      "3 cups thanda peene ka paani",
+      "2 bada chamach nimbu ka ras",
+      "¼ chhota chamach sonth powder",
+      "¼ chhota chamach elaichi powder",
+      "⅛ chhota chamach pisi kali mirch"
+    ],
+    "steps": [
+      "Gud paani mein ghulne tak hilayein. Bareek chhanni se jug mein chhanein.",
+      "Nimbu, sonth, elaichi aur kali mirch milayein. Chakh kar thoda paani ya nimbu adjust karein.",
+      "Glass mein daalne se pehle dobara hilayein. Thanda serve karein."
+    ],
+    "tip": "Gud bareek ghisein, thande paani mein jaldi ghulega."
   }
 };

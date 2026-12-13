@@ -9,8 +9,8 @@ const data = fs.readFileSync(path.join(site, "recipes.js"), "utf8");
 const recipes = vm.runInNewContext(data + "\nSwaadfolioRecipes");
 const credits = fs.readFileSync(path.join(site, "credits.html"), "utf8");
 
-test("the Indian collection has 100 unique recipes", () => {
-  assert.equal(recipes.length, 100);
+test("the Indian collection has 116 unique recipes", () => {
+  assert.equal(recipes.length, 116);
   assert.equal(new Set(recipes.map(r => r.id)).size, recipes.length);
   assert.equal(new Set(recipes.map(r => r.name.toLowerCase())).size, recipes.length);
   assert.ok(recipes.every(r => r.country === "IN"));
@@ -64,4 +64,12 @@ test("Jeera Aloo and Tomato Chutney keep photos for every ingredient", () => {
     assert.ok(recipes.some(r => r.id === id));
     assert.ok(guide[id].every(item => item.includes("|")), id);
   }
+});
+
+test("the catalogue includes drinks and labels egg, fish and chicken recipes", () => {
+  assert.deepEqual(Array.from(recipes.filter(r => r.course === "Drinks"), r => r.id), ["sol-kadhi", "panakam"]);
+  assert.deepEqual(Object.fromEntries(Array.from(recipes.filter(r => r.diet), r => [r.id, r.diet])), {
+    "mutta-roast": "Egg", "fish-moilee": "Fish", "shorshe-machh": "Fish",
+    "gongura-chicken": "Chicken", "chicken-sukka": "Chicken"
+  });
 });

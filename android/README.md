@@ -1,8 +1,8 @@
 # Swaadfolio Android preview
 
-Swaadfolio 100 Preview (0.3.0) supports Android 8.0+ with an up-to-date Android System WebView. The debug package `com.dapperdude404.swaadfolio.preview100` installs alongside earlier Swaadfolio APKs. Open the earlier app for saved recipes you created there. This preview starts with its own cookbook storage.
+Swaadfolio 116 Preview (0.4.0) supports Android 8.0+ with an up-to-date Android System WebView. The debug package `com.dapperdude404.swaadfolio.preview116` installs alongside earlier Swaadfolio APKs. Open the earlier app for saved recipes you created there. This preview starts with its own cookbook storage.
 
-The app bundles the website's `dist/` recipe book. Hinglish is the default, with descriptions, ingredient lists, methods, kitchen notes and Beginner cooking mode for all 100 dishes. Use the language controls at the top of the cookbook, beside the method or in Beginner mode. English is fully available. The French and Spanish starter packs translate navigation and cooking controls while showing recipes in English.
+The app bundles the website's `dist/` recipe book. Hinglish is the default, with descriptions, ingredient lists, methods, kitchen notes and Beginner cooking mode for all 116 dishes. Use the language controls at the top of the cookbook, beside the method or in Beginner mode. English is fully available. The French and Spanish starter packs translate navigation and cooking controls while showing recipes in English.
 
 The APK uses AndroidX WebViewAssetLoader at a fixed HTTPS app origin, DOM storage, Android Back navigation, system-bar insets and the system image picker. There is no JavaScript/native bridge. It requests no network, camera or broad storage permission. External HTTPS credits open in the device browser. Photos are restricted to JPG, PNG and WebP; the web app validates size and decodes them before storing.
 
@@ -27,6 +27,7 @@ Catalogue updates require rebuilding and installing a compatible signed APK. The
 
 ## Acceptance checks on a device
 
+- Browse Drinks and toggle Vegetarian only.
 - Launch, search `pyaaz`, filter courses and open several recipes. Verify that original dish photos, new dish placeholders and selected ingredient photos render.
 - Choose Hinglish, restart, and verify language persistence. Check French/Spanish coverage notices.
 - Start Besan Chilla, choose 1–6 portions, and verify water in ingredients and method agrees; navigate to both end steps and back.

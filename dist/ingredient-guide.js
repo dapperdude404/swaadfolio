@@ -99,5 +99,174 @@ const SwaadfolioIngredientGuide = {
   "sandesh": ["full-fat doodh", "nimbu ka ras, zarurat ke hisaab se|lemon", "paani, nimbu ka ras patla karne ke liye|water", "pisi cheeni", "elaichi powder"],
   "chhena-poda": ["taza bina namak ka chhena, chhana hua par nam", "cheeni, chhena aur base ke liye", "bareek sooji", "doodh, zarurat ke hisaab se", "ghee, mix aur tin ke liye", "elaichi powder", "kate kaju"],
   "ada-pradhaman": ["sukhe chawal ke ada", "paani, ada ubaalne ke liye|water", "ghisa gud", "paani, gud gholne ke liye|water", "patla nariyal doodh", "gaadha nariyal doodh", "elaichi powder", "ghee", "kaju"],
-  "phirni": ["basmati chawal", "paani, bhigone ke liye|water", "full-fat doodh", "cheeni", "elaichi powder", "kate pista"]
+  "phirni": ["basmati chawal", "paani, bhigone ke liye|water", "full-fat doodh", "cheeni", "elaichi powder", "kate pista"],
+  "bajra-khichdi": [
+    "dardara bajra",
+    "dhuli peeli moong dal",
+    "paani, zarurat par aur|water",
+    "namak|salt",
+    "ghee",
+    "jeera|cumin-seed"
+  ],
+  "ghugni": [
+    "poori tarah pake safed matar, chhane hue",
+    "tel|oil",
+    "jeera|cumin-seed",
+    "bareek kata pyaaz, bhunne aur upar daalne ke liye|onion",
+    "kaddukas adrak|ginger",
+    "kate tamatar|tomato",
+    "dhaniya powder",
+    "namak|salt",
+    "paani|water",
+    "nimbu ka ras|lemon"
+  ],
+  "sarva-pindi": [
+    "chawal ka atta",
+    "chana dal",
+    "paani, dal bhigone ke liye|water",
+    "paani, dough banane ke liye zarurat bhar|water",
+    "til",
+    "kaddukas adrak|ginger",
+    "hari mirch, bareek kati|green-chilli",
+    "namak|salt",
+    "tel|oil"
+  ],
+  "dhuska": [
+    "chhote dane wale chawal",
+    "chana dal",
+    "paani, bhigone ke liye|water",
+    "paani, peesne ke liye zarurat bhar|water",
+    "hari mirch|green-chilli",
+    "kaddukas adrak|ginger",
+    "namak|salt",
+    "tel, talne ke liye pan mein kaafi|oil"
+  ],
+  "matar-nimona": [
+    "hare matar",
+    "chhile aloo ke cubes|potato",
+    "tel|oil",
+    "jeera|cumin-seed",
+    "kaddukas adrak|ginger",
+    "hari mirch, kati hui|green-chilli",
+    "haldi|turmeric",
+    "paani|water",
+    "namak|salt"
+  ],
+  "mizo-pumpkin-leaves": [
+    "khane layak narm kaddu ke patte, moti nasen hata kar dhule hue",
+    "chhile kaddu ke cubes",
+    "paani|water",
+    "lehsun ki kali, kuti hui",
+    "hari mirch, cheera lagaya|green-chilli",
+    "namak|salt"
+  ],
+  "vegetable-besara": [
+    "chhile kaddu ke cubes",
+    "chhile aloo ke cubes|potato",
+    "baingan ke cubes",
+    "peeli rai",
+    "lehsun ki kali",
+    "hari mirch|green-chilli",
+    "paani, peesne aur gravy ke liye|water",
+    "sarson ka tel",
+    "haldi|turmeric",
+    "namak|salt"
+  ],
+  "nadru-yakhni": [
+    "chhili kati kamal kakdi",
+    "paani, ubaalne ke liye|water",
+    "saada full-fat dahi",
+    "chawal ka atta",
+    "saunf powder",
+    "sonth powder",
+    "namak|salt",
+    "ghee",
+    "hari elaichi, halki kuti"
+  ],
+  "lemon-sevai": [
+    "sukhi saada chawal ki sevai",
+    "tel|oil",
+    "rai",
+    "dhuli urad dal",
+    "kadi patte, dhoye hon to sukha lein",
+    "haldi|turmeric",
+    "namak|salt",
+    "nimbu ka ras|lemon"
+  ],
+  "mutta-roast": [
+    "ande",
+    "nariyal ka tel",
+    "kadi patte, dhoye hon to sukha lein",
+    "patle kate pyaaz|onion",
+    "adrak-lehsun paste",
+    "kate tamatar|tomato",
+    "lal mirch powder",
+    "garam masala",
+    "namak|salt",
+    "paani|water"
+  ],
+  "fish-moilee": [
+    "sakht gosht wali safed machhli ke fillet, bade tukde",
+    "haldi|turmeric",
+    "namak, machhli aur gravy ke liye|salt",
+    "nariyal ka tel, machhli aur gravy ke liye",
+    "patla kata pyaaz|onion",
+    "patli lambi kati adrak|ginger",
+    "hari mirch, cheera lagaya|green-chilli",
+    "kadi patte, dhoye hon to sukha lein",
+    "patla nariyal doodh",
+    "gaadha nariyal doodh",
+    "tamatar, lambe tukdon mein|tomato"
+  ],
+  "shorshe-machh": [
+    "sakht gosht wali machhli ke steaks ya mote fillet",
+    "haldi, machhli aur gravy ke liye|turmeric",
+    "namak, machhli aur gravy ke liye|salt",
+    "peeli rai",
+    "hari mirch, ek paste aur ek gravy ke liye|green-chilli",
+    "paani, paste aur gravy ke liye|water",
+    "sarson ka tel, machhli aur gravy ke liye",
+    "kalonji"
+  ],
+  "gongura-chicken": [
+    "bina haddi chicken thighs, cubes mein",
+    "dhule kate gongura ke patte",
+    "tel, patton aur masale ke liye|oil",
+    "bareek kata pyaaz|onion",
+    "adrak-lehsun paste",
+    "dhaniya powder",
+    "lal mirch powder",
+    "haldi|turmeric",
+    "namak|salt",
+    "paani|water"
+  ],
+  "chicken-sukka": [
+    "bina haddi chicken thighs, cubes mein",
+    "ghisa taza nariyal",
+    "sabut dhaniya",
+    "jeera|cumin-seed",
+    "sukhi Kashmiri mirch",
+    "tel|oil",
+    "bareek kata pyaaz|onion",
+    "adrak-lehsun paste",
+    "kadi patte, dhoye hon to sukha lein",
+    "namak|salt",
+    "paani, peesne aur pakane ke liye|water"
+  ],
+  "sol-kadhi": [
+    "sukhe bina cheeni wale kokum ke chilke",
+    "gunguna paani|water",
+    "thanda bina cheeni wala nariyal doodh",
+    "lehsun ki chhoti kali, kuti hui",
+    "namak, swaad ke hisaab se|salt",
+    "bareek kata hara dhaniya|coriander-leaf"
+  ],
+  "panakam": [
+    "ghisa gud",
+    "thanda peene ka paani|water",
+    "nimbu ka ras|lemon",
+    "sonth powder",
+    "elaichi powder",
+    "pisi kali mirch"
+  ]
 };
