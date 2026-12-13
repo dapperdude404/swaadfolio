@@ -6,6 +6,8 @@ const SwaadfolioUI = {
   fr: {label:'Français',notice:'Interface de base en français. Les recettes et les formulaires restent en anglais ; les ingrédients ont aussi des noms en hinglish.'}
 };
 const SwaadfolioLabels = {
+'AI-generated dish images':['AI se bani dish ki tasveerein','Images de plats générées par IA','Imágenes de platos generadas por IA'],
+'The 102 dish images outside the list above are AI-generated serving illustrations. They show one way each dish can be served.':['Upar ki list ke alawa baaki 102 tasveerein AI se bani hain. Yeh har dish ko parosne ka ek tarika dikhati hain.','Les 102 images de plats hors de la liste ci-dessus sont générées par IA. Elles illustrent une façon de servir chaque plat.','Las 102 imágenes de platos fuera de la lista anterior se generaron con IA. Ilustran una forma de servir cada plato.'],
 'Recipe book':['Recipe kitaab','Livre de recettes','Recetario'],
 'Saved':['Pasandida','Favoris','Guardadas'],
 'Add recipe':['Recipe jodein','Ajouter une recette','Añadir receta'],

@@ -31,12 +31,17 @@ test("the kitchen pick opens a real recipe and all recipe photos ship with credi
   const hero = home.match(/href="#recipe\/([^"]+)"/);
   assert.ok(hero && recipes.some(r => r.id === hero[1]));
   const withPhotos = recipes.filter(r => r.photo !== false);
-  assert.equal(withPhotos.length, 14);
+  assert.equal(withPhotos.length, recipes.length);
+  for (const id of ["samosa", "ragda-pattice"]) {
+    assert.ok(withPhotos.some(r => r.id === id && r.photo === true), id);
+  }
   for (const r of withPhotos) {
     const bytes = fs.readFileSync(path.join(site, "assets", r.id + ".webp"));
     assert.equal(bytes.toString("ascii", 8, 12), "WEBP");
   }
-  assert.ok((credits.match(/commons\.wikimedia\.org\/wiki\/File:/g) || []).length >= withPhotos.length);
+  assert.ok((credits.match(/commons\.wikimedia\.org\/wiki\/File:/g) || []).length >= recipes.filter(r => r.photo === undefined).length);
+  assert.ok(credits.includes('AI-generated dish images'));
+  assert.equal(recipes.filter(r => r.photo === true).length, 102);
 });
 
 test("ingredient guides match the recipe lists and have valid photos", () => {

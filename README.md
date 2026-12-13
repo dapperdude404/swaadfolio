@@ -62,7 +62,7 @@ For **Besan Chilla**, choose 1–6 servings to adjust ingredient amounts and the
 
 Egg, fish and chicken recipes are labelled. Use **Vegetarian only** to browse the curated vegetarian recipes.
 
-The original 14 dishes have recipe photos. New dishes use an illustrated recipe card and show the available ingredient photos in their checklists.
+All 116 curated dishes have images. The 14 original photographs have source credits, and the 102 newer images are labelled as AI-generated serving illustrations in [Photo credits](dist/credits.html).
 
 ## Get started
 

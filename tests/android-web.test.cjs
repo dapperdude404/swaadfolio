@@ -92,15 +92,17 @@ test('expanded catalogue preserves saved recipes and opens a new dish with trans
  try {
   assert.equal(d.querySelectorAll('#grid .card').length,116);
   assert.equal(d.querySelector('[data-save="besan-chilla"]').getAttribute('aria-pressed'),'true');
-  assert.ok(d.querySelector('a[href="#recipe/besan-chilla"] .card-photo img'));
+  for (const id of ['besan-chilla', 'samosa', 'ragda-pattice']) {
+   assert.equal(d.querySelector('a[href="#recipe/' + id + '"] .card-photo img')?.getAttribute('src'), 'assets/' + id + '.webp');
+  }
   assert.match(d.querySelector('a[href="#recipe/idli"] .meta').textContent,/10 h 25 min/);
 
   const search=d.querySelector('#search');
   search.value='matar paneer pyaaz';
   search.dispatchEvent(new w.Event('input'));
   const card=d.querySelector('a[href="#recipe/matar-paneer"]');
-  assert.ok(card?.querySelector('.placeholder'));
-  assert.equal(card.querySelector('img'),null);
+  assert.equal(card?.querySelector('img')?.getAttribute('src'),'assets/matar-paneer.webp');
+  assert.equal(card.querySelector('.placeholder'),null);
 
   const routeChanged=new Promise(resolve=>w.addEventListener('hashchange',resolve,{once:true}));
   w.location.hash=card.hash;
