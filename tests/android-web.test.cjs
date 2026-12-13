@@ -87,10 +87,10 @@ test('personal recipe editor keeps draft text and stable course values across la
  dom.window.close();
 });
 
-test('100-recipe catalogue preserves saved recipes and opens a new dish with translated cooking steps',async()=>{
+test('expanded catalogue preserves saved recipes and opens a new dish with translated cooking steps',async()=>{
  const dom=boot('#recipes',{'swaadfolio.v1.saved.besan-chilla':'1'}),w=dom.window,d=w.document;
  try {
-  assert.equal(d.querySelectorAll('#grid .card').length,100);
+  assert.equal(d.querySelectorAll('#grid .card').length,116);
   assert.equal(d.querySelector('[data-save="besan-chilla"]').getAttribute('aria-pressed'),'true');
   assert.ok(d.querySelector('a[href="#recipe/besan-chilla"] .card-photo img'));
   assert.match(d.querySelector('a[href="#recipe/idli"] .meta').textContent,/10 h 25 min/);
@@ -116,6 +116,27 @@ test('100-recipe catalogue preserves saved recipes and opens a new dish with tra
   assert.match(d.querySelector('.cook-panel').textContent,/Add tomatoes, coriander powder and chilli/);
   assert.equal(w.localStorage.getItem('swaadfolio.v1.language'),'en');
   assert.equal(d.querySelector('#method-language').value,'en');
+ } finally {
+  dom.window.close();
+ }
+});
+
+test('drinks and vegetarian filters work with search and Hinglish diet labels',()=>{
+ const dom=boot('#recipes'),w=dom.window,d=w.document;
+ try {
+  const grid=d.querySelector('#grid');
+  assert.equal(grid.querySelector('a[href="#recipe/fish-moilee"] .diet-label').textContent,'Machhli');
+  const vegetarian=d.querySelector('#vegetarian-only');
+  vegetarian.click();
+  assert.equal(grid.querySelectorAll('.card').length,111);
+  assert.equal(grid.querySelectorAll('.diet-label').length,0);
+  d.querySelector('[data-course="Drinks"]').click();
+  assert.deepEqual(Array.from(grid.querySelectorAll('h3'),el=>el.textContent),['Sol Kadhi','Panakam']);
+  const search=d.querySelector('#search');
+  search.value='kokum';
+  search.dispatchEvent(new w.Event('input'));
+  assert.equal(grid.querySelector('h3').textContent,'Sol Kadhi');
+  assert.equal(grid.querySelectorAll('.card').length,1);
  } finally {
   dom.window.close();
  }

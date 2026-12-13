@@ -2,7 +2,7 @@
   "use strict";
   const byId = (id) => document.getElementById(id);
   const t = SwaadfolioLanguage.translate;
-  const courses = {"All recipes":"grid", Breakfast:"sun", Mains:"bowl", Sides:"leaf", Snacks:"snack", Desserts:"sweet"};
+  const courses = {"All recipes":"grid", Breakfast:"sun", Mains:"bowl", Sides:"leaf", Snacks:"snack", Desserts:"sweet", Drinks:"cup"};
   const shapes = {
     book:'<path d="M3 4.5c3.5-.5 6.4.2 9 2.3 2.6-2.1 5.5-2.8 9-2.3v14.2c-3.5-.5-6.3.1-9 2.3-2.7-2.2-5.5-2.8-9-2.3zM12 6.8V21"/>',
     bookmark:'<path d="M6 4.5A1.5 1.5 0 0 1 7.5 3h9A1.5 1.5 0 0 1 18 4.5V21l-6-4-6 4z"/>',
@@ -16,6 +16,7 @@
     leaf:'<path d="M20.5 3c-8.3.3-15.9 3-15.9 10.3 0 4.8 5.8 7.3 9.9 4.3 4.2-3 5.2-8.5 6-14.6zM3 21l12-12"/>',
     snack:'<path d="M10.7 4.8a1.5 1.5 0 0 1 2.6 0l7 12.3a1.5 1.5 0 0 1-1.3 2.3H5a1.5 1.5 0 0 1-1.3-2.3zM8 15l6.3 4.4"/>',
     sweet:'<path d="M3 11h18a9 9 0 0 1-8 8v2h-2v-2a9 9 0 0 1-8-8zM6.3 10.5a4 4 0 0 1 5.2-4.1 3.5 3.5 0 0 1 6.8.8M16 5.5l2.3-2.8"/>',
+    cup:'<path d="M5 3h14l-2 18H7zM6 9h12"/>',
     flower:'<path d="M12 2c2 0 2.2 2.7 2.1 4.4 1.2-1.2 3.4-2.8 4.7-1.5s-.4 3.5-1.6 4.7c1.7-.1 4.4.1 4.4 2.1s-2.7 2.2-4.4 2.1c1.2 1.2 2.9 3.4 1.6 4.7s-3.5-.3-4.7-1.5c.1 1.7-.1 4.4-2.1 4.4s-2.2-2.7-2.1-4.4c-1.2 1.2-3.4 2.8-4.7 1.5s.4-3.5 1.6-4.7c-1.7.1-4.4-.1-4.4-2.1s2.7-2.2 4.4-2.1C5.6 8.4 3.9 6.2 5.2 4.9s3.5.3 4.7 1.5C9.8 4.7 10 2 12 2z"/><circle cx="12" cy="11.8" r="1.8"/>',
     level:'<path d="M4 20v-5h3v5zM10.5 20v-9h3v9zM17 20V5h3v15z"/>'
   };
@@ -36,8 +37,8 @@
   let recipes = [], saved = new Set(), route = {}, toastTimer;
   let storageWorks = true;
   const filters = {
-    recipes:{course:"All recipes", query:"", scroll:0},
-    saved:{course:"All recipes", query:"", scroll:0}
+    recipes:{course:"All recipes", query:"", vegetarian:false, scroll:0},
+    saved:{course:"All recipes", query:"", vegetarian:false, scroll:0}
   };
   const checklists = new Map();
   const cookState = new Map();
@@ -94,6 +95,9 @@
     }
     return '<div class="placeholder" aria-hidden="true">' + icon("book") + '</div>';
   }
+  function dietLabel(recipe) {
+    return recipe.diet ? '<span class="diet-label">' + esc(recipe.diet) + '</span>' : "";
+  }
   function formatTime(totalMinutes) {
     if (totalMinutes < 60) return totalMinutes + " min";
     const hours = Math.floor(totalMinutes / 60);
@@ -113,9 +117,10 @@
     const pool = route.view === "saved" ? recipes.filter(r => saved.has(r.id)) : recipes;
     const rows = pool.filter(r => {
       if (f.course !== "All recipes" && f.course !== r.course) return false;
+      if (f.vegetarian && (!curated.has(r.id) || r.diet)) return false;
       const names = (SwaadfolioIngredientGuide[r.id] || []).map(entry => entry.split("|")[0]);
       const hinglish = SwaadfolioHinglish[r.id];
-      const haystack = normal([r.name,r.region,t(r.region),r.course,t(r.course),r.description,
+      const haystack = normal([r.name,r.region,t(r.region),r.course,t(r.course),r.diet,t(r.diet ?? ""),r.description,
         hinglish?.description,...r.ingredients,...(hinglish?.ingredients ?? []),...names].join(" "));
       return terms.every(term => haystack.includes(term));
     });
@@ -125,7 +130,7 @@
       '<article class="card"><a class="card-link" href="' + hrefFor(r.id,route.view) + '" aria-label="' + esc(t("Open recipe") + " · " + r.name) + '">' +
       '<div class="card-photo">' + imageFor(r) + '</div><div class="card-info"><span class="region">' + esc(r.region) + '</span><h3 data-no-translate>' +
       esc(r.name) + '</h3><p data-no-translate>' + esc(SwaadfolioLanguage.recipe(r).description) + '</p><div class="meta"><span>' + icon("clock") + formatTime(r.minutes) +
-      '</span><i class="sep"></i><span>' + icon(courses[r.course]) + esc(r.course) + '</span></div></div></a>' + saveButton(r,true) + '</article>'
+      '</span><i class="sep"></i><span>' + icon(courses[r.course]) + esc(r.course) + '</span>' + dietLabel(r) + '</div></div></a>' + saveButton(r,true) + '</article>'
     ).join("");
     const empty = byId("empty"); empty.hidden = !!rows.length;
     if (!rows.length) {
@@ -147,6 +152,7 @@
     byId("collection-title").textContent = isSaved ? "Saved recipes" : "The Indian collection";
     byId("kicker").textContent = isSaved ? "My cookbook" : "Regional cookbook";
     byId("search").value = f.query;
+    byId("vegetarian-only").checked = f.vegetarian;
     byId("filters").innerHTML = Object.entries(courses).map(([c,i]) => '<button type="button" class="filter" data-course="' + c +
       '" aria-pressed="' + (f.course === c) + '">' + icon(i) + c + '</button>').join("");
     cards();
@@ -192,7 +198,7 @@
       '</div><div class="detail-intro"><span class="overline"><span>' + esc(r.region) + '</span> · <span>' + esc(r.course) +
       '</span></span><h1 tabindex="-1" data-no-translate>' + esc(r.name) + '</h1><p data-no-translate' + recipeLang + '>' +
       esc(description) + '</p><div class="meta"><span>' + icon("clock") + formatTime(r.minutes) + '</span><span>' +
-      icon("serve") + 'Serves ' + esc(servings) + '</span>' + level + '</div><div class="actions">' + saveButton(r,false) +
+      icon("serve") + 'Serves ' + esc(servings) + '</span>' + dietLabel(r) + level + '</div><div class="actions">' + saveButton(r,false) +
       (isCurated ? '' : '<a class="button ghost" href="#edit/' + r.id + '">Edit recipe</a>') + '</div></div></div>' +
       '<div class="cook-tools"><button type="button" class="button primary" data-cook-start>' +
       (cooking ? 'Close cooking mode' : 'Start beginner cooking mode') + '</button>' + changePortions + '</div>' + cookPanel +
@@ -327,11 +333,18 @@
       cards();
     } else if (b.hasAttribute("data-reset") || b.id==="clear") {
       filters[route.view].query="";
-      if (b.hasAttribute("data-reset")) filters[route.view].course="All recipes";
+      if (b.hasAttribute("data-reset")) {
+        filters[route.view].course="All recipes";
+        filters[route.view].vegetarian=false;
+      }
       showBook(); byId("search").focus();
     } else if (b.hasAttribute("data-delete")) byId("delete-dialog").showModal();
   });
   byId("search").addEventListener("input", e=>{filters[route.view].query=e.target.value; cards();});
+  byId("vegetarian-only").addEventListener("change", event => {
+    filters[route.view].vegetarian = event.target.checked;
+    cards();
+  });
   byId("search-form").addEventListener("submit",e=>e.preventDefault());
   byId("editor").addEventListener("input",e=>{if(typeof e.target.setCustomValidity==="function")e.target.setCustomValidity("");});
   byId("editor").addEventListener("submit", e=>{if(e.target.id==="recipe-form"){e.preventDefault();storeForm(e.target);}});

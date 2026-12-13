@@ -21,7 +21,7 @@
 
 Picture the sizzle of jeera in a warm pan, the smell of fresh dhaniya, and a meal you made yourself. Whether you're making your first chilla or returning to a family favourite, Swaadfolio is here to help you feel at home in the kitchen.
 
-Our collection brings together **100 home-style Indian recipes**, with dishes for breakfast, lunch, snacks and dessert.
+Our collection brings together **116 home-style Indian recipes**, with dishes for breakfast, lunch, snacks, drinks and dessert.
 
 ### 🔎 Aaj kya banayein?
 
@@ -37,7 +37,7 @@ Switch on **Beginner cooking mode** and take one instruction at a time. Check of
 
 ### 🌍 Apni bhasha mein
 
-The cookbook opens in **Hinglish**, with ingredient lists, methods and kitchen notes for all 100 dishes. Change the language at the top of the page, beside a recipe's method or in Beginner cooking mode. English recipes are available in full. Spanish and French translate the main navigation and cooking controls while keeping recipe text in English. See [language coverage](docs/languages.md).
+The cookbook opens in **Hinglish**, with ingredient lists, methods and kitchen notes for all 116 dishes. Change the language at the top of the page, beside a recipe's method or in Beginner cooking mode. English recipes are available in full. Spanish and French translate the main navigation and cooking controls while keeping recipe text in English. See [language coverage](docs/languages.md).
 
 ### 📖 Apni recipes, apni kahani
 
@@ -53,11 +53,14 @@ For **Besan Chilla**, choose 1–6 servings to adjust ingredient amounts and the
 
 | Course | Recipes | A taste of Swaadfolio |
 | --- | ---: | --- |
-| Breakfast | 16 | Rava Dosa · Idli · Aloo Paratha · Methi Thepla |
-| Mains | 36 | Paneer Butter Masala · Dalma · Dal Bati · Vegetable Galho |
-| Sides | 18 | Aloo Posto · Avial · Kashmiri Haak · Coconut Chutney |
-| Snacks | 16 | Khaman Dhokla · Vegetable Momo · Kutchi Dabeli · Steamed Patra |
+| Breakfast | 17 | Rava Dosa · Idli · Aloo Paratha · Methi Thepla |
+| Mains | 43 | Paneer Butter Masala · Dalma · Dal Bati · Vegetable Galho |
+| Sides | 21 | Aloo Posto · Avial · Kashmiri Haak · Coconut Chutney |
+| Snacks | 19 | Khaman Dhokla · Vegetable Momo · Kutchi Dabeli · Steamed Patra |
+| Drinks | 2 | Sol Kadhi · Panakam |
 | Desserts | 14 | Paal Payasam · Chhena Poda · Ukadiche Modak · Elaichi Phirni |
+
+Egg, fish and chicken recipes are labelled. Use **Vegetarian only** to browse the curated vegetarian recipes.
 
 The original 14 dishes have recipe photos. New dishes use an illustrated recipe card and show the available ingredient photos in their checklists.
 
