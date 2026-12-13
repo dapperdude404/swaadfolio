@@ -459,7 +459,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Cool rooms can make fermentation take longer.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "masala-dosa",
@@ -490,7 +490,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "If batter sets before it spreads, lower the heat for the next dosa.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "pesarattu",
@@ -518,7 +518,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "This batter can be cooked as soon as it is ground.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "vegetable-upma",
@@ -548,7 +548,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Stir constantly as the sooji goes in to avoid lumps.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "appam",
@@ -575,7 +575,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Cook on one side for a soft centre and crisp rim.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "puttu",
@@ -599,7 +599,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "A squeezed handful should hold briefly and crumble when pressed again.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "ven-pongal",
@@ -629,7 +629,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Loosen a thick pongal with a splash of hot water.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "akki-roti",
@@ -657,7 +657,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Cool the pan before patting more dough on it by hand.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "neer-dosa",
@@ -682,7 +682,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Stir before each pour because the ground rice settles.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "ragi-mudde",
@@ -706,7 +706,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Try it with a thin sambar so each bite can be dipped easily.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "aloo-paratha",
@@ -735,7 +735,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Cool and mash the potatoes well so the filling rolls evenly.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "methi-thepla",
@@ -765,7 +765,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Use just enough water to bring the dough together. The leaves release some moisture as you knead.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "sabudana-khichdi",
@@ -795,7 +795,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Feel a pearl between your fingertips before cooking. A hard white centre needs more soaking.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "daliya-upma",
@@ -825,7 +825,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Chop the carrots small so they cook at the same pace as the wheat.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "rajma-masala",
@@ -857,7 +857,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "If using canned beans, drain and rinse them before measuring.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "dal-makhani",
@@ -887,7 +887,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "The lentils should already mash easily before they go into the tomato masala.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "kadhi-pakora",
@@ -919,7 +919,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Whisk the yogurt mixture cold before heating so the besan disperses evenly.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "sarson-ka-saag",
@@ -948,7 +948,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Wash leafy greens in several changes of water to remove grit.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "baingan-bharta",
@@ -978,7 +978,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Pick up the roasted flesh with a spoon to leave the tougher pieces of peel behind.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "bhindi-masala",
@@ -1007,7 +1007,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Dry the okra thoroughly before slicing. A wide pan helps moisture evaporate.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "matar-paneer",
@@ -1039,7 +1039,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Simmer paneer gently once added so the cubes stay soft.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "lauki-chana-dal",
@@ -1068,7 +1068,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Cut the lauki into even cubes so they finish together.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "methi-malai-matar",
@@ -1098,7 +1098,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Use mainly fenugreek leaves. Coarse stems can make the sauce fibrous.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "gatte-ki-sabzi",
@@ -1130,7 +1130,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Cut one gatta open before slicing the rest. The centre should be firm with no raw paste.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "panchmel-dal",
@@ -1162,7 +1162,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Test the chana dal for doneness first. It usually takes the longest to soften.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "dal-bati",
@@ -1190,7 +1190,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Keep the bati the same size and split one open to check the centre.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "kashmiri-dum-aloo",
@@ -1220,7 +1220,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Use Kashmiri chilli powder for colour and add it with water so it does not scorch.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "chana-madra",
@@ -1250,7 +1250,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Let cold yogurt sit out while you prepare the spices, then whisk it well before adding it.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "kafuli",
@@ -1279,7 +1279,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Make the rice flour slurry separately to avoid lumps in the saag.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "bhutte-ka-kees",
@@ -1309,7 +1309,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Grate the corn over a bowl so the sweet milky juices go into the pan too.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "gujarati-dal",
@@ -1340,7 +1340,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Taste after the jaggery melts and adjust the tamarind to your liking.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "dal-dhokli",
@@ -1372,7 +1372,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Cut smaller diamonds for easy spoonfuls and faster cooking.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "handvo",
@@ -1405,7 +1405,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "If the lauki is very wet, squeeze it lightly before adding it.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "pav-bhaji",
@@ -1438,7 +1438,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Mash the vegetables while hot so they blend without much effort.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "misal-pav",
@@ -1472,7 +1472,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Keep farsan separate until the bowls are served so it stays crunchy.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "vangi-bhaat",
@@ -1502,7 +1502,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Cool and fluff the cooked rice first so the grains stay separate.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "cholar-dal",
@@ -1532,7 +1532,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Stop cooking when the split chickpeas crush easily but still look whole.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "shukto",
@@ -1563,7 +1563,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Add the eggplant late so it holds its shape alongside the firmer vegetables.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "dalma",
@@ -1594,7 +1594,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Keep the pumpkin cubes a little larger so they stay intact as the dal finishes.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "litti-chokha",
@@ -1627,7 +1627,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "The sattu should hold together lightly in your palm. Add water in drops to keep it from getting pasty.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "sambar",
@@ -1658,7 +1658,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Add tamarind after firm vegetables soften most of the way.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "bisibele-bath",
@@ -1690,7 +1690,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "The rice thickens as it rests, so finish it a little looser than you want to serve it.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "lemon-rice",
@@ -1720,7 +1720,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Add lemon off the heat to keep its fresh flavour.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "curd-rice",
@@ -1749,7 +1749,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Mix in the yogurt once the rice is cool so it stays creamy.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "avial",
@@ -1782,7 +1782,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Keep the vegetable pieces similar in thickness and stir gently to avoid breaking them.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "kadala-curry",
@@ -1814,7 +1814,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Keep stirring as you toast coconut. It browns quickly once the moisture cooks off.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "kerala-vegetable-stew",
@@ -1846,7 +1846,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Add the thick coconut milk at the end and keep the heat low for a smooth stew.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "gutti-vankaya",
@@ -1876,7 +1876,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Check near the stem with the tip of a knife. It should slide in easily.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "gongura-pappu",
@@ -1906,7 +1906,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Taste the greens after they cook. Add more cooked dal if you prefer a milder tang.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "mushroom-xacuti",
@@ -1939,7 +1939,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Toast the coconut separately so you can stop it before it darkens too far.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "aloo-pitika",
@@ -1966,7 +1966,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Dice the onion very finely so each bite has a little crunch.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "galho",
@@ -1993,7 +1993,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Stir more often toward the end as the porridge thickens.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "chamthong",
@@ -2021,7 +2021,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Add the leafy greens last to keep their colour and texture.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "haak-saag",
@@ -2047,7 +2047,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Taste a thicker rib to check doneness before turning off the heat.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "beans-poriyal",
@@ -2076,7 +2076,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Cut the beans into small even pieces for a tender, easy-to-scoop poriyal.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "beetroot-pachadi",
@@ -2105,7 +2105,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Stir thoroughly after adding yogurt to spread the beet colour evenly.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "coconut-chutney",
@@ -2134,7 +2134,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Start with less water. A thick chutney is easier to thin after grinding.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "dhaniya-pudina-chutney",
@@ -2162,7 +2162,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Pat the herbs dry before measuring so they do not water down the chutney.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "peanut-chutney",
@@ -2190,7 +2190,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Use unsalted peanuts so you can season after blending.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "boondi-raita",
@@ -2217,7 +2217,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Keep a spoonful of dry boondi aside to sprinkle on top if you like crunch.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "vegetable-momo",
@@ -2246,7 +2246,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Let the filling cool and keep it dry so the thin wrappers seal easily.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "khandvi",
@@ -2277,7 +2277,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Prepare the spreading surface before cooking. The thick batter sets quickly off the heat.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "masala-vada",
@@ -2305,7 +2305,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Squeeze the mixture together before flattening. If it crumbles, grind a little of it finer and mix it back in.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "medu-vada",
@@ -2333,7 +2333,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Keep the batter thick enough to hold a hole. A spoonful should mound up on a plate.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "vada-pav",
@@ -2366,7 +2366,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Cool the potato mixture enough to firm up before dipping it in the batter.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "samosa",
@@ -2399,7 +2399,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Keep the oil at a gentle sizzle so the pastry cooks through before it browns.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "ragda-pattice",
@@ -2430,7 +2430,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Chill the patties briefly if they feel too soft to turn in the pan.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "bhel-puri",
@@ -2459,7 +2459,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Drain the tomato and add chutneys at the last minute to keep the bhel crunchy.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "dabeli",
@@ -2490,7 +2490,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Taste the potato after adding the masala. Store-bought blends can already contain salt.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "patra",
@@ -2522,7 +2522,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Let the cooked rolls cool before slicing so the spirals hold their shape.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "dahi-vada",
@@ -2553,7 +2553,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Squeeze the soaked vadas between both palms with a light touch so they stay whole.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "mathri",
@@ -2581,7 +2581,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Prick both sides of the discs to keep them from puffing up in the oil.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "paneer-tikka",
@@ -2612,7 +2612,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Use thick yogurt so the marinade clings instead of pooling on the tray.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "gajar-halwa",
@@ -2638,7 +2638,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Add sugar after the milk has mostly reduced, since the carrots release more moisture at that point.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "besan-ladoo",
@@ -2663,7 +2663,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Wait until the besan is just warm before stirring in sugar so the ladoos keep their texture.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "sooji-halwa",
@@ -2690,7 +2690,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Use a long spoon when adding syrup because steam rises quickly.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "shrikhand",
@@ -2714,7 +2714,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Leave space under the sieve so the cloth stays above the drained whey.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "ukadiche-modak",
@@ -2742,7 +2742,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Keep the dough covered between shaping the modaks so the surface stays soft.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "puran-poli",
@@ -2771,7 +2771,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Cook the filling until it is dry enough to shape. Wet filling pushes through the dough.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "coconut-burfi",
@@ -2796,7 +2796,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Cook until a spatula leaves a clear trail on the pan bottom before spreading the mixture.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "til-gur-ladoo",
@@ -2820,7 +2820,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Check the syrup with cold water before adding the sesame so the ladoos hold together after cooling.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "kalakand",
@@ -2845,7 +2845,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Stop when the mix is moist but holds a mound. Cooking it until dry makes the squares crumbly.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "sandesh",
@@ -2870,7 +2870,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Drain the chhena until it stops dripping and still feels soft enough to knead.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "chhena-poda",
@@ -2897,7 +2897,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Use moist crumbled chhena for the soft centre and cool the cake before slicing.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "ada-pradhaman",
@@ -2926,7 +2926,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Keep the heat gentle after adding thick coconut milk so the texture stays smooth.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "phirni",
@@ -2952,7 +2952,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Stir along the bottom, where the fine rice tends to settle as it thickens.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "bajra-khichdi",
@@ -2978,7 +2978,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Use cracked, rather than whole, millet for this pot-cooked version.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "ghugni",
@@ -3008,7 +3008,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Keep the cooked peas mostly whole so each spoonful has some bite.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "sarva-pindi",
@@ -3037,7 +3037,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Start pressing each round before turning on the heat.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "dhuska",
@@ -3065,7 +3065,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Fry one small round first to check the batter and cut it open to check the centre.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "matar-nimona",
@@ -3094,7 +3094,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Stop pulsing while you can still see pieces of peas.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "mizo-pumpkin-leaves",
@@ -3120,7 +3120,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Use only tender pumpkin leaves sold for cooking. Removing the tough ribs makes the stew easier to eat.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "vegetable-besara",
@@ -3150,7 +3150,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Add the mustard paste near the end for a fresher mustard flavour.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "nadru-yakhni",
@@ -3179,7 +3179,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Stir continuously until the yogurt starts to simmer to keep the gravy smooth.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "lemon-sevai",
@@ -3207,7 +3207,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Drain the sevai promptly once tender so the strands stay separate.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "mutta-roast",
@@ -3237,7 +3237,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Use a wide pan so the sliced onions brown evenly.",
     "country": "IN",
-    "photo": false,
+    "photo": true,
     "diet": "Egg"
   },
   {
@@ -3269,7 +3269,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Shake the pan gently to move the sauce around the fish without breaking the pieces.",
     "country": "IN",
-    "photo": false,
+    "photo": true,
     "diet": "Fish"
   },
   {
@@ -3299,7 +3299,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "If you use bone-in steaks, let diners know to watch for small bones.",
     "country": "IN",
-    "photo": false,
+    "photo": true,
     "diet": "Fish"
   },
   {
@@ -3330,7 +3330,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Add the cooked greens gradually if you prefer a gentler tang.",
     "country": "IN",
-    "photo": false,
+    "photo": true,
     "diet": "Chicken"
   },
   {
@@ -3362,7 +3362,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Add the last of the toasted coconut near the end to keep some texture.",
     "country": "IN",
-    "photo": false,
+    "photo": true,
     "diet": "Chicken"
   },
   {
@@ -3389,7 +3389,7 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Kokum varies in sourness, so save some of the extract until after tasting.",
     "country": "IN",
-    "photo": false
+    "photo": true
   },
   {
     "id": "panakam",
@@ -3415,6 +3415,6 @@ const SwaadfolioRecipes = [
     ],
     "tip": "Finely grate the jaggery so it dissolves quickly in cold water.",
     "country": "IN",
-    "photo": false
+    "photo": true
   }
 ];
