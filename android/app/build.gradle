@@ -7,15 +7,15 @@ android {
         applicationId 'com.dapperdude404.swaadfolio'
         minSdk 26
         targetSdk 35
-        versionCode 5
-        versionName '0.4.1'
+        versionCode 6
+        versionName '0.4.2'
         resValue 'string', 'app_name', 'Swaadfolio'
     }
     buildTypes {
         debug {
             // Keep earlier previews installed with their own signing keys and cookbook data.
-            applicationIdSuffix '.preview116photos'
-            resValue 'string', 'app_name', 'Swaadfolio Photo Preview'
+            applicationIdSuffix '.previewmusic'
+            resValue 'string', 'app_name', 'Swaadfolio Music Preview'
         }
     }
     compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }

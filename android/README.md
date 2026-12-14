@@ -1,6 +1,6 @@
 # Swaadfolio Android preview
 
-Swaadfolio Photo Preview (0.4.1) supports Android 8.0+ with an up-to-date Android System WebView. The debug package `com.dapperdude404.swaadfolio.preview116photos` installs alongside earlier Swaadfolio APKs. Open the earlier app for saved recipes you created there. This preview starts with its own cookbook storage.
+Swaadfolio Music Preview (0.4.2) supports Android 8.0+ with an up-to-date Android System WebView. The debug package `com.dapperdude404.swaadfolio.previewmusic` installs alongside earlier Swaadfolio APKs. Open the earlier app for saved recipes you created there. This preview starts with its own cookbook storage.
 
 The app bundles the website's `dist/` recipe book. Hinglish is the default, with descriptions, ingredient lists, methods, kitchen notes and Beginner cooking mode for all 116 dishes. Use the language controls at the top of the cookbook, beside the method or in Beginner mode. English is fully available. The French and Spanish starter packs translate navigation and cooking controls while showing recipes in English.
 
@@ -27,6 +27,7 @@ Catalogue updates require rebuilding and installing a compatible signed APK. The
 
 ## Acceptance checks on a device
 
+- Play and pause the full Swaadfolio track from the cookbook. Open a recipe and change language while playing to check that the player stays available.
 - Browse Drinks and toggle Vegetarian only.
 - Launch, search `pyaaz`, filter courses and open several recipes. Verify that dish thumbnails and selected ingredient photos render.
 - Choose Hinglish, restart, and verify language persistence. Check French/Spanish coverage notices.
