@@ -10,6 +10,29 @@ function boot(hash='#recipe/besan-chilla',storage={}) {
  return dom;
 }
 function change(w,selector,value) {const el=w.document.querySelector(selector);el.value=value;el.dispatchEvent(new w.Event('change',{bubbles:true}));}
+test('Kitchen music stays available in recipes and in every interface language', () => {
+ const dom = boot();
+ const {window} = dom;
+ const {document} = window;
+ const player = document.querySelector('.kitchen-track audio');
+ try {
+  assert.equal(player.controls, true);
+  assert.equal(player.autoplay, false);
+  assert.equal(player.preload, 'none');
+  const source = player.querySelector('source');
+  assert.equal(source.type, 'audio/mp4');
+  assert.ok(fs.statSync('dist/' + source.getAttribute('src')).size > 0);
+  for (const [language, label] of [['hi-Latn', 'Rasoi ka sangeet'], ['en', 'Kitchen music'], ['es', 'Música en la cocina'], ['fr', 'Musique en cuisine']]) {
+   change(window, '#language', language);
+   assert.equal(document.querySelector('.kitchen-track p').textContent, label);
+   assert.equal(document.querySelector('.kitchen-track audio'), player);
+   assert.equal(player.closest('[hidden]'), null);
+   assert.equal(document.getElementById(player.getAttribute('aria-labelledby')).textContent, 'थाली में अपनी दुनिया');
+  }
+ } finally {
+  window.close();
+ }
+});
 test('Android origin: cooking navigation, checklist, six portions and language switching stay consistent',()=>{
  const dom=boot('#recipe/besan-chilla',{'swaadfolio.v1.language':'en'}),w=dom.window,d=w.document;
  d.querySelector('[data-cook-start]').click();
